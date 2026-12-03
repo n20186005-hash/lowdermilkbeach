@@ -30,6 +30,13 @@ export default async function GuideIndex({ locale }: { locale: string }) {
         </p>
         <div className="w-12 h-0.5 mb-10" style={{ background: 'var(--accent)' }} />
 
+        <a
+          href={`${prefix}/nearby`}
+          className="inline-block rounded-xl border p-4 mb-8 font-medium"
+          style={{ borderColor: 'var(--border-color)', background: 'var(--bg-tertiary)', color: 'var(--accent)' }}
+        >
+          {locale === 'zh' ? '周边游览' : 'Explore nearby places'}
+        </a>
         <div className="space-y-10">
           {groups.map((group) => (
             <div key={group.id}>

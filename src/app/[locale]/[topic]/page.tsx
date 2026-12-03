@@ -1,5 +1,6 @@
 import { setRequestLocale } from 'next-intl/server';
 import type { Metadata } from 'next';
+import { places } from '@/lib/nearby';
 import GuideSubpage from '@/components/GuideSubpage';
 import {
   buildBreadcrumbLd,
@@ -52,7 +53,6 @@ export default async function TopicPage({
   const messages = (await import(`@/messages/${locale}.json`)).default;
   const page = messages[ns];
   const def = getTopic(topic)!;
-  const prefix = locale === 'zh' ? '/zh' : '/en';
 
   const partner = def.partner
     ? {
@@ -68,6 +68,21 @@ export default async function TopicPage({
     path: `/${t.slug}`,
     label: messages[t.namespace]?.title || t.slug,
   }));
+
+  const comparisonPlaces: Record<string, string> = {
+    'lowdermilk-vs-clam-pass': 'clam-pass-park',
+    'lowdermilk-vs-vanderbilt': 'vanderbilt-beach-park',
+    'lowdermilk-vs-delnor-wiggins': 'delnor-wiggins-pass-state-park',
+    'lowdermilk-vs-naples-pier': 'naples-pier',
+  };
+  const nearbyPlace = places.find(place => place.slug === comparisonPlaces[topic]);
+  const nearbyLink = nearbyPlace ? {
+    path: `/nearby/${nearbyPlace.slug}`,
+    label: nearbyPlace[locale === 'zh' ? 'zh' : 'en'].name,
+  } : topic === 'nearby-attractions' ? {
+    path: '/nearby',
+    label: locale === 'zh' ? '周边景点详情与地图' : 'Nearby place guides and maps',
+  } : null;
 
   return (
     <>
@@ -94,7 +109,7 @@ export default async function TopicPage({
       <GuideSubpage
         namespace={ns}
         partner={partner}
-        related={related.map((r) => ({ ...r, label: r.label }))}
+        related={nearbyLink ? [nearbyLink, ...related] : related}
       />
     </>
   );

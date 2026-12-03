@@ -1,4 +1,5 @@
 import type { MetadataRoute } from 'next';
+import { places } from '@/lib/nearby';
 import { TOPICS } from '@/lib/topics';
 
 const BASE_URL = 'https://lowdermilkbeach.com';
@@ -22,7 +23,11 @@ const legalRoutes = [
   { path: '/cookie-settings', priority: 0.3, changeFrequency: 'yearly' as const },
 ];
 
-const routes = [...coreRoutes, ...topicRoutes, ...legalRoutes];
+const nearbyRoutes = ['/nearby', ...places.map(place => '/nearby/' + place.slug)].map(path => ({
+  path, priority: 0.7, changeFrequency: 'monthly' as const,
+}));
+
+const routes = [...coreRoutes, ...topicRoutes, ...nearbyRoutes, ...legalRoutes];
 
 export default function sitemap(): MetadataRoute.Sitemap {
   return routes.flatMap((route) => (['en', 'zh'] as const).map((locale) => ({
@@ -32,6 +37,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: route.priority,
     alternates: {
       languages: {
+        'x-default': `${BASE_URL}/en${route.path}`,
         zh: `${BASE_URL}/zh${route.path}`,
         en: `${BASE_URL}/en${route.path}`,
       },
