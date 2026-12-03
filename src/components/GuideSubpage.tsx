@@ -86,6 +86,28 @@ export default function GuideSubpage({
               {data.intro}
             </p>
 
+            <aside className="rounded-2xl border p-5 mb-10" style={{ borderColor: 'var(--border-color)', background: 'var(--bg-tertiary)' }}>
+              <h2 className="font-display text-xl font-semibold mb-3">
+                {locale === 'zh' ? '劳德米尔克公园到访信息' : 'Lowdermilk Park visitor information'}
+              </h2>
+              <div className="space-y-2 text-sm" style={{ color: 'var(--text-secondary)' }}>
+                <p>{locale === 'zh' ? '管理主体 · 那不勒斯市公园与娱乐部' : 'Managed by City of Naples Parks & Recreation'}</p>
+                <p>{messages.basicInfo.addressValue}</p>
+                <p>{messages.reviews.ratingSummary}</p>
+                <div className="flex flex-wrap gap-x-4 gap-y-2">
+                  <a href="https://maps.app.goo.gl/7SscvaRAaJj3YuB19" className="underline underline-offset-4">
+                    {locale === 'zh' ? '地图与游客评价' : 'Map and visitor reviews'}
+                  </a>
+                  <a href={`${prefix}/directions`} className="underline underline-offset-4">
+                    {locale === 'zh' ? '交通指南' : 'Directions'}
+                  </a>
+                  <a href={`${prefix}/nearby`} className="underline underline-offset-4">
+                    {locale === 'zh' ? '周边游览' : 'Explore nearby places'}
+                  </a>
+                </div>
+              </div>
+            </aside>
+
             {data.facts && data.facts.length > 0 && (
               <>
                 <h2

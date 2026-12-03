@@ -1,0 +1,870 @@
+[
+  {
+    "slug": "baker-park",
+    "address": "50 Riverside Cir, Naples, FL 34102",
+    "operator": "City of Naples",
+    "website": "https://www.visitnaplesfl.com/listing/baker-park",
+    "image": {
+      "path": "/nearby/baker-park.webp",
+      "width": 1440,
+      "height": 951
+    },
+    "group": "parks",
+    "en": {
+      "name": "Baker Park",
+      "hours": "6 a.m.–10 p.m. daily",
+      "fee": "Free park entry",
+      "intro": "A riverside loop, a playground and the Blair Foundation Bridge make this an easy change of pace after the beach.",
+      "route": "Start at Riverside Circle and follow the park loop toward the Gordon River. Cross the bridge if you want to extend the walk into the Greenway. With children, leave time for the playground and splash pad.",
+      "photo": "From the bridge pavilion, frame the river through the railings. Keep the shared path clear for cyclists."
+    },
+    "zh": {
+      "name": "贝克公园",
+      "hours": "每天 6:00–22:00",
+      "fee": "公园免费入内",
+      "intro": "河畔环道、儿童游乐场和布莱尔基金会步桥，让这里成为离开海滩后轻松换个景色的一站。",
+      "route": "从 Riverside Circle 入园，沿环道走向戈登河。想走远些就过桥接戈登河绿道。带孩子的话，给游乐场和戏水区多留一点时间。",
+      "photo": "从桥上的亭子取景，让栏杆带出河面的纵深，拍照时给骑车的人留出通行空间。"
+    }
+  },
+  {
+    "slug": "gordon-river-greenway",
+    "address": "1596 Goodlette-Frank Road, Naples, FL 34105",
+    "operator": "Collier County Parks & Recreation",
+    "website": "https://www.collierparks.com/Parks-and-Beaches/Regional-Parks/Gordon-River-Greenway",
+    "image": {
+      "path": "/nearby/gordon-river-greenway.webp",
+      "width": 1200,
+      "height": 630
+    },
+    "group": "parks",
+    "en": {
+      "name": "Gordon River Greenway",
+      "hours": "6:30 a.m.–10 p.m. daily",
+      "fee": "Free trail access",
+      "intro": "Follow the Gordon River through mangroves on a mix of paved paths and raised boardwalks.",
+      "route": "Use the Goodlette-Frank Road entrance. Pick an overlook as your turnaround point or continue toward Baker Park. Restrooms and drinking fountains are listed by the county. Keep dogs on a leash.",
+      "photo": "Pause at a lookout and compose along the mangrove edge with the river in the background."
+    },
+    "zh": {
+      "name": "戈登河绿道",
+      "hours": "每天 6:30–22:00",
+      "fee": "绿道免费通行",
+      "intro": "沿戈登河走过红树林，脚下的步道在铺装路面与架高木栈道之间交替。",
+      "route": "从 Goodlette-Frank Road 入口出发，可选一处观景台折返，也可继续走向贝克公园。县公园部门列有洗手间和饮水设施。带狗散步请牵绳。",
+      "photo": "在观景台停下，把红树林边缘和后方的河面一起收进画面。"
+    }
+  },
+  {
+    "slug": "clam-pass-park",
+    "address": "465 Seagate Drive, Naples, FL 34103",
+    "operator": "Collier County Parks & Recreation",
+    "website": "https://www.collierparks.com/Parks-and-Beaches/Beaches/Clam-Pass-Park",
+    "image": {
+      "path": "/nearby/clam-pass-park.webp",
+      "width": 960,
+      "height": 524
+    },
+    "group": "coast",
+    "en": {
+      "name": "Clam Pass Park",
+      "hours": "6 a.m.–sunset",
+      "fee": "$10 parking without a county resident beach permit",
+      "intro": "A mangrove boardwalk leads from Seagate Drive to the Gulf beach. The walk through the trees is part of the visit.",
+      "route": "Park at the Seagate Drive entrance. Walk out through the mangroves or check the free beach tram at the entrance. Restrooms and foot showers are available. Leave time for the return trip before sunset.",
+      "photo": "Where the canopy closes over the boardwalk, use the rails to lead the eye through the trees."
+    },
+    "zh": {
+      "name": "蛤蜊湾公园",
+      "hours": "6:00 至日落",
+      "fee": "无县居民海滩停车证，停车 10 美元",
+      "intro": "从 Seagate Drive 经红树林栈道走到海湾沙滩，穿过树林的这一段本身就值得慢慢走。",
+      "route": "从 Seagate Drive 入口停车，沿栈道穿过红树林，也可到入口查看免费海滩接驳车。园内有洗手间和冲脚设施，日落前给返程预留时间。",
+      "photo": "走到树冠合拢的一段，用两侧栏杆把视线引向红树林深处。"
+    }
+  },
+  {
+    "slug": "vanderbilt-beach-park",
+    "address": "100 Vanderbilt Beach Road, Naples, FL 34108",
+    "operator": "Collier County Parks & Recreation",
+    "website": "https://www.collierparks.com/Parks-and-Beaches/Beaches/Vanderbilt-Beach-Park",
+    "image": {
+      "path": "/nearby/vanderbilt-beach-park.webp",
+      "width": 1200,
+      "height": 630
+    },
+    "group": "coast",
+    "en": {
+      "name": "Vanderbilt Beach Park",
+      "hours": "8 a.m.–sunset",
+      "fee": "$10 parking without a county resident beach permit",
+      "intro": "A North Naples beach with garage parking, foot showers and a short walk from the main access to the sand.",
+      "route": "Drive to the west end of Vanderbilt Beach Road and use the parking garage. From January through March, aim to arrive before 10 a.m. Walk from the main access to the shore and rinse at the foot showers on the way back.",
+      "photo": "Take the shoreline from the public access, using the dunes as a side frame from the designated path."
+    },
+    "zh": {
+      "name": "范德比尔特海滩公园",
+      "hours": "8:00 至日落",
+      "fee": "无县居民海滩停车证，停车 10 美元",
+      "intro": "北那不勒斯的一处海滩，停车楼离主入口近，步行一小段就到沙滩，回程可冲脚。",
+      "route": "沿 Vanderbilt Beach Road 向西开到停车楼。1 至 3 月尽量在 10 点前到达。从主入口步行到海边，返程经过冲脚处。",
+      "photo": "从公共入口取景，站在指定步道上，让一侧沙丘为海岸线构图。"
+    }
+  },
+  {
+    "slug": "delnor-wiggins-pass-state-park",
+    "address": "11135 Gulfshore Drive, Naples, FL 34108",
+    "operator": "Florida State Parks",
+    "website": "https://www.floridastateparks.org/parks-and-trails/delnor-wiggins-pass-state-park",
+    "image": {
+      "path": "/nearby/delnor-wiggins-pass-state-park.webp",
+      "width": 1200,
+      "height": 630
+    },
+    "group": "coast",
+    "en": {
+      "name": "Delnor-Wiggins Pass State Park",
+      "hours": "8 a.m.–sunset daily",
+      "fee": "$6 per vehicle. Pay at the kiosk and display the receipt.",
+      "intro": "Dune paths open onto a stretch of Gulf shore on a barrier island. Pack water before leaving North Naples.",
+      "route": "Follow Gulfshore Drive to the state park entrance. Pay at the kiosk and use an open beach crossover. The state park lists temporary restrooms and no drinking water. Follow posted access signs on the way to the sand.",
+      "photo": "At a beach crossover, frame the water between the dune plants while staying on the path."
+    },
+    "zh": {
+      "name": "德尔诺—威金斯通道州立公园",
+      "hours": "每天 8:00 至日落",
+      "fee": "每辆车 6 美元，在自助机付款后把收据放在仪表台上。",
+      "intro": "穿过沙丘步道，眼前就是屏障岛上的海湾沙滩。从北那不勒斯出发前先带好饮水。",
+      "route": "沿 Gulfshore Drive 到州立公园入口，在自助机缴费，从开放的通道下沙滩。园方列有临时洗手间，园内无饮水补给。沿途按入口和通行标牌行走。",
+      "photo": "站在通往海滩的步道上，让两侧沙丘植物框住远处的海面。"
+    }
+  },
+  {
+    "slug": "barefoot-beach-preserve",
+    "address": "505 Barefoot Beach Boulevard, Naples, FL 34134",
+    "operator": "Collier County Parks & Recreation",
+    "website": "https://www.collierparks.com/Parks-and-Beaches/Beaches/Barefoot-Beach-Preserve",
+    "image": {
+      "path": "/nearby/barefoot-beach-preserve.webp",
+      "width": 1440,
+      "height": 958
+    },
+    "group": "coast",
+    "en": {
+      "name": "Barefoot Beach Preserve",
+      "hours": "8 a.m.–sunset",
+      "fee": "$10 parking without a county resident beach permit",
+      "intro": "A barrier-island preserve with a Gulf shoreline and opportunities to watch coastal wildlife from the beach.",
+      "route": "Turn south from Bonita Beach Road toward Barefoot Beach Boulevard and navigate to the preserve at number 505. Walk the open beach and leave space for shorebirds. Dogs are prohibited.",
+      "photo": "Use a longer lens for shorebirds and stay outside marked wildlife areas."
+    },
+    "zh": {
+      "name": "赤脚海滩自然保护区",
+      "hours": "8:00 至日落",
+      "fee": "无县居民海滩停车证，停车 10 美元",
+      "intro": "保护区坐落在屏障岛上，沿着海湾沙滩走，可以停下来观察沿岸动物。",
+      "route": "从 Bonita Beach Road 向南转往 Barefoot Beach Boulevard，导航到 505 号保护区。沿开放沙滩散步，给滨鸟留出距离。园内禁止带狗。",
+      "photo": "用长焦拍滨鸟，留在标示的动物保护区之外。"
+    }
+  },
+  {
+    "slug": "naples-botanical-garden",
+    "address": "4820 Bayshore Drive, Naples, FL 34112",
+    "operator": "Naples Botanical Garden",
+    "website": "https://www.naplesgarden.org/visit/plan-your-visit/",
+    "image": {
+      "path": "/nearby/naples-botanical-garden.webp",
+      "width": 800,
+      "height": 500
+    },
+    "group": "culture",
+    "en": {
+      "name": "Naples Botanical Garden",
+      "hours": "9 a.m.–5 p.m. daily",
+      "fee": "$27 adults, $12 ages 4–17, free for ages 3 and under",
+      "intro": "Walk from tropical display gardens to water-lily pools and native coastal habitats in the Bayshore area.",
+      "route": "Enter from Bayshore Drive and pick up a garden map. Start with the cultivated gardens and water-lily pools, then take the paved lake path if there is time. Accessible routes reach the cultivated gardens and birding tower.",
+      "photo": "For a close-up of a water lily, angle the camera down from the path and include a patch of reflected sky."
+    },
+    "zh": {
+      "name": "那不勒斯植物园",
+      "hours": "每天 9:00–17:00",
+      "fee": "成人 27 美元，4–17 岁 12 美元，3 岁及以下免费",
+      "intro": "来到 Bayshore 一带，从热带展示园一路走到开着睡莲的池塘，再看看佛州本地滨海植被。",
+      "route": "从 Bayshore Drive 入园后先拿一张导览图，先看展示园和睡莲池，再按时间决定是否走湖滨铺装步道。无障碍路线可到展示园和观鸟塔。",
+      "photo": "站在步道上俯拍睡莲，给水中倒映的天空留一点画面。"
+    }
+  },
+  {
+    "slug": "sugden-regional-park",
+    "address": "4284 Avalon Drive, Naples, FL 34112",
+    "operator": "Collier County Parks & Recreation",
+    "website": "https://www.collierparks.com/Parks-and-Beaches/Regional-Parks/Sugden-Regional-Park",
+    "image": {
+      "path": "/nearby/sugden-regional-park.webp",
+      "width": 960,
+      "height": 960
+    },
+    "group": "parks",
+    "en": {
+      "name": "Sugden Regional Park",
+      "hours": "8 a.m.–sunset daily",
+      "fee": "Free park entry. Check the operator for classes and rentals.",
+      "intro": "Take a walk around freshwater Lake Avalon, with a lakeside beach and picnic areas along the way.",
+      "route": "Enter from Avalon Drive. Follow the path around the lake, using the gazebo as a break point. For programmed sailing or water-skiing, check arrangements with the park before traveling.",
+      "photo": "Near the gazebo, angle across the lake to bring both open water and the opposite shore into the frame."
+    },
+    "zh": {
+      "name": "萨格登区域公园",
+      "hours": "每天 8:00 至日落",
+      "fee": "公园免费入内，课程及租用费用见园方。",
+      "intro": "沿淡水湖阿瓦隆湖散步，途中可经过湖畔沙滩和野餐区。",
+      "route": "从 Avalon Drive 入园，沿湖边步道走，可在凉亭休息。计划参加帆船或滑水课程的话，出发前先和园方确认安排。",
+      "photo": "在凉亭附近斜拍湖面，让开阔的水面和对岸同时入镜。"
+    }
+  },
+  {
+    "slug": "freedom-park",
+    "address": "1515 Golden Gate Parkway, Naples, FL 34105",
+    "operator": "Collier County Parks & Recreation",
+    "website": "https://www.collierparks.com/Parks-and-Beaches/Regional-Parks/Fred-W-Coyle-Freedom-Park",
+    "image": {
+      "path": "/nearby/freedom-park.webp",
+      "width": 1200,
+      "height": 630
+    },
+    "group": "parks",
+    "en": {
+      "name": "Fred W. Coyle Freedom Park",
+      "hours": "January–April, 8 a.m.–sunset",
+      "fee": "Free park entry",
+      "intro": "Raised boardwalks cross restored wetlands and reach covered lookout pavilions around a small lake.",
+      "route": "Enter from Golden Gate Parkway during the January–April season. Choose a pavilion as your turnaround or follow the boardwalk farther around the lake. Plan the walk around the outdoor trail while the exhibit building is closed.",
+      "photo": "Use a pavilion opening to frame the wetland plants and the water behind them."
+    },
+    "zh": {
+      "name": "弗雷德·科伊尔自由公园",
+      "hours": "1 至 4 月开放，8:00 至日落",
+      "fee": "公园免费入内",
+      "intro": "架高栈道穿过修复后的湿地，通向小湖周围几处带顶棚的观景亭。",
+      "route": "1 至 4 月开放期间从 Golden Gate Parkway 入园。可走到一座观景亭折返，也可沿栈道继续绕湖。展览楼关闭期间，把时间留给户外步道。",
+      "photo": "借观景亭的开口取景，把湿地植物和后方水面一起拍进去。"
+    }
+  },
+  {
+    "slug": "historic-palm-cottage",
+    "address": "137 12th Avenue South, Naples, FL 34102",
+    "operator": "Naples Historical Society",
+    "website": "https://napleshistoricalsociety.org/tour-overview/",
+    "image": {
+      "path": "/nearby/historic-palm-cottage.webp",
+      "width": 960,
+      "height": 960
+    },
+    "group": "culture",
+    "en": {
+      "name": "Historic Palm Cottage",
+      "hours": "Tue–Sat, noon–4 p.m. during the tour season. December has a separate program.",
+      "fee": "Paid guided visits. Check the booking calendar for the selected tour.",
+      "intro": "This 1895 house museum near the Naples Pier tells the story of early Old Naples through a guided interior visit and garden.",
+      "route": "Check in on 12th Avenue South. For a late-afternoon tour, arrive early enough to see the Norris Gardens and Smith Exhibit Hall before the museum closes at 4 p.m. City parking is available across the street.",
+      "photo": "Photograph the exterior from the public sidewalk or garden. Photography is prohibited inside the cottage and exhibit hall."
+    },
+    "zh": {
+      "name": "历史棕榈小屋",
+      "hours": "导览季周二至周六 12:00–16:00。12 月有独立活动安排。",
+      "fee": "导览收费，按所选场次在预订日历查看价格。",
+      "intro": "这座建于 1895 年的老宅靠近那不勒斯码头，通过室内导览和庭园，讲述老城早期的生活。",
+      "route": "到 12th Avenue South 签到。若选下午较晚的导览，提前到，在 16:00 闭馆前先逛诺里斯花园和史密斯展厅。街对面有市政停车位。",
+      "photo": "可在公共人行道或花园拍建筑外观，小屋和展厅内禁止拍摄。"
+    }
+  },
+  {
+    "slug": "cambier-park",
+    "address": "755 8th Ave S, Naples, FL 34102",
+    "operator": "City of Naples",
+    "website": "https://www.naplesgov.com/parksrec/page/cambier-park",
+    "image": {
+      "path": "/nearby/cambier-park.webp",
+      "width": 1200,
+      "height": 630
+    },
+    "group": "parks",
+    "en": {
+      "name": "Cambier Park",
+      "hours": "Daytime visit. Check the city listing for facility hours.",
+      "fee": "Free park entry. Tennis bookings are separate.",
+      "intro": "An Old Naples park with a playground, tennis courts and an outdoor stage a short walk from Fifth Avenue South.",
+      "route": "Start from 8th Avenue South. If you're meeting someone downtown, use the playground or bandshell as your landmark and continue on foot to Fifth Avenue South.",
+      "photo": "Photograph the bandshell from the lawn to show the open space in front of the stage."
+    },
+    "zh": {
+      "name": "坎比尔公园",
+      "hours": "建议白天游览，场地时段见市政页面。",
+      "fee": "公园免费入内，网球场另行预约。",
+      "intro": "老城公园内有儿童游乐场、网球场和户外舞台，从南第五大道步行即可到达。",
+      "route": "从南第八大道入园。与朋友在市区会合，可约在游乐场或露天舞台，再一起走到南第五大道。",
+      "photo": "从草坪拍摄露天舞台，把舞台前的开阔空间一起纳入画面。"
+    }
+  },
+  {
+    "slug": "corkscrew-swamp-sanctuary",
+    "address": "375 Sanctuary Road W, Naples, FL 34120",
+    "operator": "National Audubon Society",
+    "website": "https://corkscrew.audubon.org/visit",
+    "image": {
+      "path": "/nearby/corkscrew-swamp-sanctuary.webp",
+      "width": 1200,
+      "height": 630
+    },
+    "group": "parks",
+    "en": {
+      "name": "Audubon Corkscrew Swamp Sanctuary",
+      "hours": "Check the timed-entry calendar before the inland drive.",
+      "fee": "Paid admission. Reserve your entry time online.",
+      "intro": "A raised trail threads through pine flatwoods, wet prairie and old-growth bald cypress. This is an inland outing with a different landscape from Lowdermilk.",
+      "route": "Navigate to the visitor center on Sanctuary Road. Bring water and walk the boardwalk at a slow pace, stopping at openings in the canopy to watch for birds.",
+      "photo": "Use the shape of the towering cypress trunks for a vertical composition. Stay on the boardwalk."
+    },
+    "zh": {
+      "name": "奥杜邦螺旋沼泽保护区",
+      "hours": "往内陆开车前，先查看分时入场日历。",
+      "fee": "入场收费，可在线预约入场时段。",
+      "intro": "架高步道串起松林、湿草原和老生落羽杉林。这里适合安排成一趟内陆之旅，和劳德米尔克海滩是两种景色。",
+      "route": "导航到 Sanctuary Road 的游客中心，带上水，放慢脚步走栈道，在林间视野开阔处停下观鸟。",
+      "photo": "站在栈道上竖拍，把高大的落羽杉树干从下到上收进取景框。"
+    }
+  },
+  {
+    "slug": "fifth-avenue-south",
+    "address": "5th Ave S, Naples, FL 34102",
+    "operator": "City of Naples (public street)",
+    "website": "https://www.fifthavenuesouth.com/",
+    "image": {
+      "path": "/nearby/fifth-avenue-south.webp",
+      "width": 1200,
+      "height": 630
+    },
+    "group": "culture",
+    "en": {
+      "name": "Fifth Avenue South",
+      "hours": "Public street. Shops and restaurants set their own hours.",
+      "fee": "Free to stroll. Purchases and parking vary.",
+      "intro": "A walkable Old Naples avenue with storefronts, sidewalk dining and theater entrances.",
+      "route": "Start near Cambier Park and walk the downtown blocks along Fifth Avenue South. For a show, use the theater address rather than the street midpoint.",
+      "photo": "At a crossing, look back down the row of storefronts from the sidewalk to capture the street's scale."
+    },
+    "zh": {
+      "name": "南第五大道",
+      "hours": "公共街道，商店和餐厅各有营业时间。",
+      "fee": "散步免费，消费及停车按各处安排。",
+      "intro": "老城一条适合步行的街道，两旁是店面、街边餐桌和剧院入口。",
+      "route": "从坎比尔公园附近出发，沿南第五大道走过市中心街区。去看演出时，直接导航到剧场门牌。",
+      "photo": "在路口的人行道回拍一排店面，街道的尺度更容易看出来。"
+    }
+  },
+  {
+    "slug": "golisano-childrens-museum-of-naples",
+    "address": "15080 Livingston Rd, Naples, FL 34109",
+    "operator": "Golisano Children’s Museum of Naples",
+    "website": "https://www.cmon.org/",
+    "image": {
+      "path": "/nearby/golisano-childrens-museum-of-naples.webp",
+      "width": 1200,
+      "height": 630
+    },
+    "group": "culture",
+    "en": {
+      "name": "Golisano Children’s Museum of Naples",
+      "hours": "See the museum calendar for its admission sessions.",
+      "fee": "Paid museum admission. See the ticket page for age and resident rates.",
+      "intro": "Hands-on play exhibits give young children an indoor outing near North Collier Regional Park.",
+      "route": "Enter from Livingston Road and use the museum entrance at number 15080. Choose a few exhibits to start with and leave room for children to return to a favorite.",
+      "photo": "For a family photo, frame your own group near the entrance without other children in the background."
+    },
+    "zh": {
+      "name": "戈利萨诺那不勒斯儿童博物馆",
+      "hours": "开放场次见馆方日历。",
+      "fee": "入馆收费，年龄与居民票价见购票页。",
+      "intro": "馆内以动手玩的互动展项为主，适合带年幼的孩子来北科利尔区域公园一带安排室内活动。",
+      "route": "从 Livingston Road 开到 15080 号馆门。先选几个展项，再留些时间让孩子回到最喜欢的一处。",
+      "photo": "在入口附近拍家庭照，选个背景里没有其他孩子的角度。"
+    }
+  },
+  {
+    "slug": "holocaust-museum-cohen-education-center",
+    "address": "975 Imperial Golf Course Blvd, Naples, FL 34110",
+    "operator": "Holocaust Museum & Cohen Education Center",
+    "website": "https://hmcec.org/",
+    "image": {
+      "path": "/nearby/holocaust-museum-cohen-education-center.webp",
+      "width": 1200,
+      "height": 630
+    },
+    "group": "culture",
+    "en": {
+      "name": "Holocaust Museum & Cohen Education Center",
+      "hours": "Check the museum's daily schedule and last admission.",
+      "fee": "Paid admission. See the museum for ticket options.",
+      "intro": "Artifacts, photographs and individual stories document the Holocaust and its aftermath in a North Naples museum.",
+      "route": "Use the Imperial Golf Course Boulevard address. Leave time to read the narratives at your own pace. If visiting with children, review the exhibit themes together before entering.",
+      "photo": "Use the entrance sign for a location photo. Follow the museum's instructions in the galleries."
+    },
+    "zh": {
+      "name": "大屠杀博物馆与科恩教育中心",
+      "hours": "当天开放和最晚入馆时间见馆方日程。",
+      "fee": "入馆收费，票种见馆方公告。",
+      "intro": "这座北那不勒斯博物馆用实物、照片和个人故事讲述大屠杀及其后续影响。",
+      "route": "导航到 Imperial Golf Course Boulevard。留时间慢慢读展板，带孩子同行时，可先一起了解展览主题。",
+      "photo": "地点纪念照可拍入口标牌，展厅内按馆方指引拍摄。"
+    }
+  },
+  {
+    "slug": "naples-city-dock",
+    "address": "880 12th Ave S, Naples, FL 34102",
+    "operator": "City of Naples",
+    "website": "https://www.naplesgov.com/citydock",
+    "image": {
+      "path": "/nearby/naples-city-dock.webp",
+      "width": 1200,
+      "height": 630
+    },
+    "group": "culture",
+    "en": {
+      "name": "Naples City Dock",
+      "hours": "Dock office and charter hours vary. Confirm your departure time with the operator.",
+      "fee": "Charters and marina services are priced separately.",
+      "intro": "A working marina on Naples Bay, with views of docked boats and a separate waterfront feel from the Gulf-facing pier.",
+      "route": "Head east along 12th Avenue South to the bay. Stick to public walkways or follow your charter's check-in directions if going out on the water.",
+      "photo": "From the public waterfront, frame the line of moored boats from the side without stepping onto an assigned slip."
+    },
+    "zh": {
+      "name": "那不勒斯市政船坞",
+      "hours": "船坞办公室与船游各有时段，按所订行程确认出发时间。",
+      "fee": "船游和码头服务按项目收费。",
+      "intro": "这里是那不勒斯湾的运营中游艇码头，可看停泊的船只，与面向海湾的观光码头各有景色。",
+      "route": "沿南第十二大道向东走到湾边。步行留在公共通道，出船则按预约方的指引签到。",
+      "photo": "站在公共水岸，侧拍成排的停泊船只，留在泊位专用通道之外。"
+    }
+  },
+  {
+    "slug": "naples-depot-museum",
+    "address": "1051 5th Ave S, Naples, FL 34102",
+    "operator": "Collier County Museums",
+    "website": "https://www.colliermuseums.com/Locations/Naples-Depot-Museum",
+    "image": {
+      "path": "/nearby/naples-depot-museum.webp",
+      "width": 1200,
+      "height": 630
+    },
+    "group": "culture",
+    "en": {
+      "name": "Naples Depot Museum",
+      "hours": "Tue–Sat, 9 a.m.–4 p.m. Check holiday closures.",
+      "fee": "Free admission",
+      "intro": "A restored railroad station tells the story of how rail travel and other forms of transport changed southwest Florida.",
+      "route": "Start at the depot building on Fifth Avenue South. Walk through the transportation exhibits, then look at the station and rail equipment from outside. The separate train museum has its own schedule.",
+      "photo": "From the public approach, frame the depot building lengthwise so the station profile is easy to see."
+    },
+    "zh": {
+      "name": "那不勒斯火车站博物馆",
+      "hours": "周二至周六 9:00–16:00，节日闭馆安排见馆方。",
+      "fee": "免费入馆",
+      "intro": "修复后的老火车站用铁路及其他交通展品，讲述交通如何改变佛罗里达州西南部。",
+      "route": "从南第五大道的老站房入馆，先看交通展览，再到户外看站房和铁路设备。另设的模型火车馆有自己的开放时间。",
+      "photo": "从公共通道沿站房长边取景，能拍清站房轮廓。"
+    }
+  },
+  {
+    "slug": "naples-pier",
+    "address": "25 12th Ave S, Naples, FL 34102",
+    "operator": "City of Naples",
+    "website": "https://www.naplesgov.com/parksrec/page/naples-pier",
+    "image": {
+      "path": "/nearby/naples-pier.webp",
+      "width": 1200,
+      "height": 630
+    },
+    "group": "coast",
+    "en": {
+      "name": "Naples Pier",
+      "hours": "Pier closed for reconstruction. Follow city notices for surrounding access.",
+      "fee": "The pier deck is closed. City beach parking rules apply nearby.",
+      "intro": "The seaward landmark at the end of 12th Avenue South is being rebuilt. Plan an Old Naples walk around the adjacent public streets.",
+      "route": "Navigate to the west end of 12th Avenue South. Stay outside the work area and follow the city's beach-access signs. Combine the stop with Historic Palm Cottage a block inland.",
+      "photo": "Photograph the seaward view only from a signed public access. The gallery photo shows the landmark; use city notices for current conditions."
+    },
+    "zh": {
+      "name": "那不勒斯码头",
+      "hours": "码头重建期间关闭，周边通行按市政公告。",
+      "fee": "码头栈桥关闭，周边按市政海滩停车规定收费。",
+      "intro": "南第十二大道尽头这座伸向海面的地标正在重建。可以把老城散步安排在临近的公共街道。",
+      "route": "导航到南第十二大道西端，避开施工区，按市政海滩通行牌走。可顺路参观往内陆一个街区的历史棕榈小屋。",
+      "photo": "只从标示的公共通道朝海面拍摄。配图为地标实景，现场开放状态见市政公告。"
+    }
+  },
+  {
+    "slug": "north-collier-regional-park",
+    "address": "15000 Livingston Road, Naples, FL 34109",
+    "operator": "Collier County Parks & Recreation",
+    "website": "https://www.collierparks.com/Parks-and-Beaches/Regional-Parks/North-Collier-Regional-Park",
+    "image": {
+      "path": "/nearby/north-collier-regional-park.webp",
+      "width": 1200,
+      "height": 630
+    },
+    "group": "parks",
+    "en": {
+      "name": "North Collier Regional Park",
+      "hours": "Check county hours for the park and individual facilities.",
+      "fee": "Park access and ticketed facilities have separate terms.",
+      "intro": "This Livingston Road park groups sports fields and recreational paths in one large site.",
+      "route": "Use the main entrance at 15000 Livingston Road and choose parking for the part of the park you plan to visit. Allow extra walking time between facilities.",
+      "photo": "Use the park's open paths as a foreground when framing the surrounding fields."
+    },
+    "zh": {
+      "name": "北科利尔区域公园",
+      "hours": "公园及各设施开放时段见县公园页面。",
+      "fee": "公园和收费设施各有入场规定。",
+      "intro": "Livingston Road 上这座区域公园有运动场及休闲步道，场地开阔。",
+      "route": "从 Livingston Road 15000 号主入口进园，按要去的设施选停车区，设施之间的步行也留些时间。",
+      "photo": "拍开阔运动场时，可把公园步道放进前景。"
+    }
+  },
+  {
+    "slug": "revs-institute",
+    "address": "2500 Horseshoe Dr S, Naples, FL 34104",
+    "operator": "Revs Institute",
+    "website": "https://museum.revsinstitute.org/visit/tickets/",
+    "image": {
+      "path": "/nearby/revs-institute.webp",
+      "width": 1200,
+      "height": 630
+    },
+    "group": "culture",
+    "en": {
+      "name": "Revs Institute",
+      "hours": "Tue, Thu and Sat, 10 a.m.–4 p.m. Advance booking required.",
+      "fee": "Paid timed tickets. The last regular entry slot is at 2 p.m.",
+      "intro": "Historic racing and road cars are displayed as examples of engineering and design, with time to examine them up close.",
+      "route": "Book a slot before driving to Horseshoe Drive South. Start with the display closest to your interests, then use the station guides for context on the cars and their design.",
+      "photo": "Follow the posted photography rules. At an allowed display, a three-quarter angle shows the car's lines and front details together."
+    },
+    "zh": {
+      "name": "雷夫斯汽车博物馆",
+      "hours": "周二、周四、周六 10:00–16:00，须事先订时段。",
+      "fee": "分时票收费，常规最晚入场时段为 14:00。",
+      "intro": "展馆把历史赛车和公路汽车作为工程与设计实例展出，可以近距离慢慢看。",
+      "route": "到 Horseshoe Drive South 之前先订时段。先逛最感兴趣的一组车，再请展区讲解员介绍车型与设计背景。",
+      "photo": "在允许拍照的展区，从车身斜前方拍摄，一张照片就能看清侧面线条和车头细节。"
+    }
+  },
+  {
+    "slug": "river-park-aquatic-center",
+    "address": "451 11th St N, Naples, FL 34102",
+    "operator": "City of Naples",
+    "website": "https://www.visitnaplesfl.com/listing/river-park-aquatic-center",
+    "image": {
+      "path": "/nearby/river-park-aquatic-center.webp",
+      "width": 1200,
+      "height": 630
+    },
+    "group": "parks",
+    "en": {
+      "name": "River Park Aquatic Center",
+      "hours": "Pool and program times are published by the city.",
+      "fee": "Free general admission. Programs have separate terms.",
+      "intro": "A city pool with children's water features near residential streets north of downtown Naples.",
+      "route": "Go to 11th Street North and use the aquatic center entrance. Check which swim session matches your group, especially if you want lap swimming instead of open recreation.",
+      "photo": "Photograph the entrance sign from outside. Follow pool conduct rules and respect other swimmers' privacy."
+    },
+    "zh": {
+      "name": "河滨公园水上中心",
+      "hours": "泳池与课程时间见市政公布的时刻表。",
+      "fee": "普通入场免费，课程另有安排。",
+      "intro": "那不勒斯市中心以北住宅区附近的市政泳池，设有儿童戏水设施。",
+      "route": "从北第十一街到水上中心入口。按同行者的需求选时段，游泳训练与家庭自由戏水分开看。",
+      "photo": "可从外侧拍入口标牌，泳池内遵守场地规定，并留意其他泳客的隐私。"
+    }
+  },
+  {
+    "slug": "the-baker-museum",
+    "address": "5833 Pelican Bay Blvd, Naples, FL 34108",
+    "operator": "Artis—Naples",
+    "website": "https://artisnaples.org/baker-museum/",
+    "image": {
+      "path": "/nearby/the-baker-museum.webp",
+      "width": 1200,
+      "height": 630
+    },
+    "group": "culture",
+    "en": {
+      "name": "The Baker Museum",
+      "hours": "See the Artis—Naples calendar for museum hours.",
+      "fee": "Paid museum admission. Exhibitions and special events may have separate terms.",
+      "intro": "Modern and contemporary works fill the galleries of the Artis—Naples campus museum, with changing exhibitions alongside the collection.",
+      "route": "Use the Pelican Bay Boulevard entrance and follow museum signs on the campus. Read the exhibition list before choosing which galleries to spend most of your visit in.",
+      "photo": "Look up from the public courtyard for an exterior architectural photo. In galleries, follow each exhibition's rules."
+    },
+    "zh": {
+      "name": "贝克艺术博物馆",
+      "hours": "开放时段见 Artis—Naples 日历。",
+      "fee": "入馆收费，特展和活动可有独立票务安排。",
+      "intro": "Artis—Naples 园区内的博物馆以现代与当代艺术为主，常设馆藏之外还有轮换展览。",
+      "route": "从 Pelican Bay Boulevard 进入园区，按标牌走向美术馆。先看展览清单，再挑最想细看的展厅。",
+      "photo": "可在公共庭院仰拍建筑外观，展厅内依各展览规定。"
+    }
+  },
+  {
+    "slug": "the-naples-players",
+    "address": "701 5th Ave S, Naples, FL 34102",
+    "operator": "The Naples Players",
+    "website": "https://naplesplayers.org/",
+    "image": {
+      "path": "/nearby/the-naples-players.webp",
+      "width": 1200,
+      "height": 630
+    },
+    "group": "culture",
+    "en": {
+      "name": "The Naples Players",
+      "hours": "Performance hours depend on the show.",
+      "fee": "Ticketed performances. Prices vary by production and seat.",
+      "intro": "The downtown community theater is an evening stop for musicals, comedy and drama on Fifth Avenue South.",
+      "route": "Navigate to 701 Fifth Avenue South and arrive before curtain time. If you plan to have dinner nearby first, check the show's arrival and late-seating rules before making a reservation.",
+      "photo": "For a keepsake photo, use the theater facade and marquee before entering. Follow the theater's rules during the performance."
+    },
+    "zh": {
+      "name": "那不勒斯剧团剧院",
+      "hours": "按所选剧目的场次入场。",
+      "fee": "演出凭票，价格随剧目及座位而异。",
+      "intro": "南第五大道上的社区剧院，晚上可安排音乐剧、喜剧或话剧。",
+      "route": "导航到南第五大道 701 号，在开演前到场。若先在附近吃晚餐，订餐前可先看剧院入场和迟到就座规则。",
+      "photo": "进场前可拍剧院立面和演出招牌，演出中按剧院规定。"
+    }
+  },
+  {
+    "slug": "third-street-south",
+    "address": "3rd St S, Naples, FL 34102",
+    "operator": "City of Naples (public street)",
+    "website": "https://thirdstreetsouth.com/",
+    "image": {
+      "path": "/nearby/third-street-south.webp",
+      "width": 1200,
+      "height": 630
+    },
+    "group": "culture",
+    "en": {
+      "name": "Third Street South",
+      "hours": "Public street. Shops and restaurants set their own hours.",
+      "fee": "Free to stroll. Parking and purchases vary.",
+      "intro": "Old Naples storefronts, planted courtyards and sidewalk tables make this a relaxed walking stop near the Gulf.",
+      "route": "Begin around 12th Avenue South and follow Third Street on foot. Take a break in the shopping blocks, then continue toward Palm Cottage if you have a tour booked.",
+      "photo": "From the public sidewalk, use planted corners and storefront awnings as foreground detail."
+    },
+    "zh": {
+      "name": "南第三街",
+      "hours": "公共街道，店铺及餐厅各有营业时间。",
+      "fee": "逛街免费，停车与消费依各处安排。",
+      "intro": "老城店面、种着花木的庭院和街边座位，让这里成为海湾旁适合放慢脚步的一站。",
+      "route": "从南第十二大道附近出发，沿南第三街步行。可在商业街区稍作休息，再按预约时间去历史棕榈小屋。",
+      "photo": "从公共人行道拍街景，把转角花木和店面的遮阳篷当作前景。"
+    }
+  },
+  {
+    "slug": "tin-city",
+    "address": "1200 5th Ave S, Naples, FL 34102",
+    "operator": "Tin City Waterfront Shops",
+    "website": "https://www.tincityofnaples.com/",
+    "image": {
+      "path": "/nearby/tin-city.webp",
+      "width": 1200,
+      "height": 630
+    },
+    "group": "culture",
+    "en": {
+      "name": "Tin City Waterfront Shops",
+      "hours": "See the complex listing and individual merchant hours.",
+      "fee": "Free to browse. Meals and cruises are priced separately.",
+      "intro": "Tin-roofed buildings and waterfront shops line this downtown stop near the mouth of the Gordon River.",
+      "route": "Use the Fifth Avenue South entrance. Walk through the shop buildings toward the public waterfront edge. Boat passengers should locate their operator's check-in rather than assuming every boat leaves from the same slip.",
+      "photo": "From a public part of the complex, frame the tin roof with the boats and water beyond it."
+    },
+    "zh": {
+      "name": "锡城水岸街区",
+      "hours": "街区开放及各店铺营业时段分别查询。",
+      "fee": "逛街免费，餐饮与出船另行收费。",
+      "intro": "靠近戈登河河口的市区水岸一站，铁皮屋顶下有商店和餐饮空间。",
+      "route": "从南第五大道进入，穿过店铺区走向公共水岸。参加船游的游客按运营方指引签到，各船只的泊位不同。",
+      "photo": "站在街区公共区域，让铁皮屋顶和后方的船、水面一起入镜。"
+    }
+  },
+  {
+    "slug": "wonder-gardens",
+    "address": "27180 Old 41 Rd, Bonita Springs, FL 34135",
+    "operator": "Wonder Gardens",
+    "website": "https://wondergardens.org/",
+    "image": {
+      "path": "/nearby/wonder-gardens.webp",
+      "width": 1200,
+      "height": 630
+    },
+    "group": "culture",
+    "en": {
+      "name": "Wonder Gardens",
+      "hours": "See the garden's visitor calendar for seasonal hours.",
+      "fee": "Paid admission. Check the garden's ticket page.",
+      "intro": "A historic Bonita Springs garden with tropical plantings and resident wildlife makes an extra stop north of Naples.",
+      "route": "Drive to Old 41 Road in downtown Bonita Springs. Follow the garden paths between planted sections and wildlife habitats. Give children time to watch from the marked viewing areas.",
+      "photo": "Use the garden path to frame dense tropical foliage and keep the camera outside habitat barriers."
+    },
+    "zh": {
+      "name": "奇趣花园",
+      "hours": "季节开放时间见园方日历。",
+      "fee": "入园收费，票价见园方购票页。",
+      "intro": "博尼塔斯普林斯的历史花园有热带植物与园内动物，适合往那不勒斯以北走时加一站。",
+      "route": "开车到博尼塔斯普林斯市中心的 Old 41 Road，沿园路穿过植物展示区和动物栖息区，带孩子的话，可在标示的观察区多停一会儿。",
+      "photo": "从园路取景拍茂密的热带植物，相机留在动物栖息区围栏之外。"
+    }
+  },
+  {
+    "slug": "via-miramar-park",
+    "address": "Via Miramar, Naples, FL 34103",
+    "operator": "City of Naples",
+    "website": "https://www.visitnaplesfl.com/listing/via-miramar-park",
+    "image": {
+      "path": "/nearby/via-miramar-park.webp",
+      "width": 1200,
+      "height": 630
+    },
+    "group": "coast",
+    "en": {
+      "name": "Via Miramar Park",
+      "hours": "Use the posted city beach-access hours.",
+      "fee": "City beach parking rules apply.",
+      "intro": "This Park Shore access is just north of Doctor's Pass and has foot rinsing and shower facilities.",
+      "route": "Turn onto Via Miramar and use the marked beach parking. Walk straight out to the Gulf shore and use the rinse area before returning to the car.",
+      "photo": "Look down the shore from the marked sand access and keep clear of private entrances and dunes."
+    },
+    "zh": {
+      "name": "米拉玛海滩公园",
+      "hours": "开放时段以市政海滩入口标示为准。",
+      "fee": "停车按市政海滩停车规定。",
+      "intro": "这处 Park Shore 海滩入口在多克特通道以北，有冲脚与冲洗设施。",
+      "route": "转进 Via Miramar，使用标示的海滩停车区。沿步行通道到海边，回车前可在冲脚区冲洗。",
+      "photo": "从标示的公共入口沿海岸取景，避开私人出入口和沙丘。"
+    }
+  },
+  {
+    "slug": "naples-zoo",
+    "address": "1590 Goodlette-Frank Rd, Naples, FL 34102",
+    "operator": "Naples Zoo at Caribbean Gardens",
+    "website": "https://www.napleszoo.org/",
+    "image": {
+      "path": "/nearby/naples-zoo.webp",
+      "width": 1440,
+      "height": 810
+    },
+    "group": "culture",
+    "en": {
+      "name": "Naples Zoo at Caribbean Gardens",
+      "hours": "9 a.m.–4:30 p.m. Check special-event hours.",
+      "fee": "Paid admission. Current age bands and discounts are listed by the zoo.",
+      "intro": "Animal habitats sit amid established botanical plantings in a compact Naples zoo.",
+      "route": "Use the zoo entrance at 1590 Goodlette-Frank Road. Pick up the zoo map before heading into the loop and check the day's program for animal talks.",
+      "photo": "At signed viewing points, keep flash off and step aside after photographing so another visitor can look."
+    },
+    "zh": {
+      "name": "加勒比花园那不勒斯动物园",
+      "hours": "9:00–16:30，特殊活动时段见园方。",
+      "fee": "入园收费，各年龄票价与优惠见园方。",
+      "intro": "这座那不勒斯动物园坐落在历史植物园中，沿途在成熟的花木间串起各动物展区。",
+      "route": "从 Goodlette-Frank Road 1590 号动物园入口进场。先拿园区图，再顺着游览环道走，并查看当天的动物讲解。",
+      "photo": "在标示的观赏点关掉闪光灯，拍完让出位置给后面的游客。"
+    }
+  },
+  {
+    "slug": "tigertail-beach-park",
+    "address": "480 Hernando Dr, Marco Island, FL 34145",
+    "operator": "Collier County Parks & Recreation",
+    "website": "https://www.collierparks.com/Parks-and-Beaches/Beaches/Tigertail-Beach%C2%A0Park",
+    "image": {
+      "path": "/nearby/tigertail-beach-park.webp",
+      "width": 1440,
+      "height": 953
+    },
+    "group": "coast",
+    "en": {
+      "name": "Tigertail Beach Park",
+      "hours": "6 a.m.–sunset",
+      "fee": "$10 parking without a county resident beach permit",
+      "intro": "A Marco Island stop for lagoon views, shorebirds and a more open barrier-island landscape across the water.",
+      "route": "Navigate to Hernando Drive and start from the parking lot at the public lagoon edge. Bring water before arrival because the county lists concessions as closed. Follow posted access directions for the outer shoreline.",
+      "photo": "Frame the lagoon from the public shore and use a longer lens for birds across the water."
+    },
+    "zh": {
+      "name": "虎尾海滩公园",
+      "hours": "6:00 至日落",
+      "fee": "无县居民海滩停车证，停车 10 美元",
+      "intro": "来到马可岛，可在这站看潟湖、滨鸟和水对面开阔的屏障岛景观。",
+      "route": "导航到 Hernando Drive，停车后先走到公共潟湖岸。县方列的餐饮售卖点暂关，出发前先带水。去外侧海岸按现场通行指引。",
+      "photo": "站在公共岸线取景拍潟湖，要拍水对面的滨鸟可用长焦。"
+    }
+  },
+  {
+    "slug": "rookery-bay-environmental-learning-center",
+    "address": "300 Tower Road, Naples, FL 34113",
+    "operator": "Rookery Bay National Estuarine Research Reserve",
+    "website": "https://rookerybay.org/visit/environmental-learning-center/",
+    "image": {
+      "path": "/nearby/rookery-bay-environmental-learning-center.webp",
+      "width": 680,
+      "height": 510
+    },
+    "group": "culture",
+    "en": {
+      "name": "Rookery Bay Environmental Learning Center",
+      "hours": "Tue–Sat, 9 a.m.–4 p.m. Oct–Jun, 10 a.m.–4 p.m. Jul–Aug. Closed in September.",
+      "fee": "$10 adults, $5 ages 4–12, free for ages 3 and under",
+      "intro": "Aquariums and exhibits introduce the estuary where freshwater and saltwater meet south of Naples.",
+      "route": "Turn onto Tower Road for the learning center. Start indoors with the estuary exhibits. Check the reserve's trail notices before adding a boardwalk stop elsewhere in the reserve.",
+      "photo": "Photograph the center exterior from the arrival path. Keep flash off for aquarium photos where photography is permitted."
+    },
+    "zh": {
+      "name": "鲁克里湾环境学习中心",
+      "hours": "周二至周六开放，10 至 6 月 9:00–16:00，7 至 8 月 10:00–16:00，9 月闭馆。",
+      "fee": "成人 10 美元，4–12 岁 5 美元，3 岁及以下免费",
+      "intro": "水族展示和展品介绍那不勒斯以南淡水、咸水交汇形成的河口生态。",
+      "route": "转进 Tower Road 到学习中心，先逛室内河口展区。想顺路去保护区其他栈道时，先看管理方的步道公告。",
+      "photo": "从到达步道拍中心外观，在允许拍照的水族展示区关掉闪光灯。"
+    }
+  },
+  {
+    "slug": "collier-museum-at-government-center",
+    "address": "3331 Tamiami Trail East, Naples, FL 34112",
+    "operator": "Collier County Museums",
+    "website": "https://www.colliermuseums.com/Locations",
+    "image": {
+      "path": "/nearby/collier-museum-at-government-center.webp",
+      "width": 1200,
+      "height": 899
+    },
+    "group": "culture",
+    "en": {
+      "name": "Collier Museum at Government Center",
+      "hours": "Tue–Sat, 9 a.m.–4 p.m. Closed national holidays.",
+      "fee": "Free admission",
+      "intro": "County history galleries and outdoor displays sit in a five-acre landscaped site in East Naples.",
+      "route": "Navigate to the Government Center on Tamiami Trail East and follow the museum signage. Start with the galleries for context, then walk the grounds to see the outdoor displays.",
+      "photo": "Use the landscaped public paths to frame an outdoor display together with its surroundings."
+    },
+    "zh": {
+      "name": "科利尔县政府中心博物馆",
+      "hours": "周二至周六 9:00–16:00，联邦节假日闭馆。",
+      "fee": "免费入馆",
+      "intro": "这座东那不勒斯博物馆占地约五英亩，设有县史展厅、户外展件和本地植物景观。",
+      "route": "导航到 Tamiami Trail East 的县政府中心，再按标牌找博物馆。先看展厅了解背景，再到户外看展件。",
+      "photo": "从园内公共小径取景，把室外展件和周围环境都放进画面。"
+    }
+  }
+]

@@ -1025,21 +1025,21 @@
     "title": "Is Lowdermilk Beach Open Today?",
     "intro": "Lowdermilk Park — best known to visitors as Lowdermilk Beach — is a City of Naples public beach park at 1301 Gulf Shore Blvd N. It is open every day of the year unless the City closes it for a named storm, a water-quality event such as red tide, or maintenance work.",
     "todayLabel": "Today in Naples, Florida",
-    "openLabel": "Open now",
-    "closedLabel": "Closed now",
-    "checkingLabel": "Checking current status…",
+    "openLabel": "Within regular hours",
+    "closedLabel": "Outside regular hours",
+    "checkingLabel": "Loading Naples local time…",
     "hoursLabel": "Published hours",
     "hoursValue": "Daily 5:00 AM – 11:00 PM",
-    "opensAt": "Opens today at 5:00 AM",
-    "closesAt": "Closes today at 11:00 PM",
+    "opensAt": "Regular opening: 5:00 AM",
+    "closesAt": "Regular closing: 11:00 PM",
     "altLabel": "Also listed by the City as“dawn to dusk”",
     "verified": "Hours last verified October 2026 — they can change. Check the City of Naples before visiting.",
     "officialLabel": "Official park page (City of Naples)",
     "weatherLabel": "Weather, tides & sunset",
     "parkingLabel": "Parking & fees",
-    "openNote": "Within published hours the beach, lawns, restrooms and playground are open; showers and rinse stations are available at the walkovers.",
-    "closedNote": "Outside published hours the parking lot is closed and beach access is shut. Return at 5:00 AM.",
-    "likely": "Lowdermilk Beach is very likely open today."
+    "openNote": "Check City notices for any changes to park or facility access.",
+    "closedNote": "For early or late visits, follow posted facility and parking hours.",
+    "likely": "Based on the published schedule. See City notices for temporary closures."
   },
   "visitorDirectory": {
     "title": "Lowdermilk Park Visitor Directory",
@@ -2192,7 +2192,7 @@
       { "label": "Botanical Garden", "value": "~4 mi E" }
     ],
     "sections": [
-      { "heading": "Walkable and short drives", "content": "The Naples Pier and the 5th Avenue South / Third Street South shopping and dining districts are a short drive (or a long coastal walk) southeast. Both make easy half-day add-ons after a morning on the sand." },
+      { "heading": "Walkable and short drives", "content": "The Naples Pier area and the Fifth Avenue South and Third Street South districts are southeast of Lowdermilk. The pier deck is closed for reconstruction. For a half-day outing, pair the beach at 12th Avenue South with the downtown shops or Historic Palm Cottage." },
       { "heading": "Family and nature stops", "content": "The Naples Zoo at Caribbean Gardens and the Naples Botanical Garden are roughly 3–4 miles east — good full-day pairings, especially with kids or gardeners. Verify seasonal hours before you go." },
       { "heading": "Bigger day trips", "content": "For a longer outing, consider the Everglades edge, Marco Island or the farther north beaches (Vanderbilt, Delnor-Wiggins). Those are 30–45+ minutes away, so treat them as separate trips rather than same-day add-ons to Lowdermilk." }
     ],
@@ -2475,8 +2475,8 @@
     ],
     "sections": [
       { "heading": "Two central beaches", "content": "Lowdermilk and the Naples Pier beach are both on the central Naples shore, about 1.5–2 miles apart. Lowdermilk is a self-contained park; the Pier beach centers on the historic fishing pier and the adjacent downtown district." },
-      { "heading": "How the metrics compare", "content": "The Pier adds a landmark (and fishing/sightseeing) but its beach services differ from Lowdermilk's lawns and playground. Note: the Naples Pier has undergone rebuild/repair projects that can affect access — verify its current open status before you go. Compare the table for parking, access and fit." },
-      { "heading": "Which should you choose?", "content": "Choose Lowdermilk for a full-family park day with showers and a playground; choose the Pier beach if you want the pier experience, downtown dining and a classic Naples photo, and check the pier's current status first." }
+      { "heading": "How the metrics compare", "content": "The pier deck is closed for reconstruction. Compare the signed beach access at 12th Avenue South with Lowdermilk’s lawns, showers and playground." },
+      { "heading": "Which should you choose?", "content": "Choose Lowdermilk for a family beach day with showers and a playground. Visit the beach near the pier for the Old Naples streets and nearby dining, and follow posted signs around the construction site." }
     ],
     "tables": [
       {

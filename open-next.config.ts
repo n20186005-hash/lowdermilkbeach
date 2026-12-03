@@ -11,7 +11,7 @@ export default {
   ...cloudflareConfig,
   // `package.json` aliases the `build` script to `opennextjs-cloudflare build`
   // so that a plain `npm run build` produces the OpenNext worker.
-  // Therefore OpenNext must build the Next.js app directly (`next build`) instead
+  // Therefore OpenNext must run the Next.js build script directly instead
   // of running `npm run build`, which would recurse into `opennextjs-cloudflare build`.
-  buildCommand: "next build",
+  buildCommand: "npm run build:next",
 };

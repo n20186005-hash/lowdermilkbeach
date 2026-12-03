@@ -8,6 +8,8 @@ export const routing = defineRouting({
   localePrefix: 'always',
   pathnames: {
     '/': '/',
+    '/nearby': '/nearby',
+    '/nearby/[place]': '/nearby/[place]',
     // Visitor-intent subpages (one entry per registered topic).
     ...Object.fromEntries(
       TOPICS.map((t) => [`/${t.slug}` as const, `/${t.slug}` as const])
