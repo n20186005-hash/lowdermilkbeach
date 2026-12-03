@@ -1,0 +1,808 @@
+{
+  "baker-park": {
+    "en": {
+      "background": "Opened in 2019, Baker Park gave this stretch of the Gordon River a public waterfront. Notice how the open lawns meet the planted riverbank, then stop at the covered bridge for a view down the channel.",
+      "steps": [
+        "Start at the Riverside Circle entrance",
+        "Circle the lawn toward the river",
+        "Turn back at Blair Foundation Bridge or cross into the Greenway"
+      ],
+      "faq": {
+        "question": "Can I visit without crossing the bridge?",
+        "answer": "Yes. The park loop and playground are on the Baker Park side. Cross the bridge to make the walk longer."
+      }
+    },
+    "zh": {
+      "background": "贝克公园于 2019 年开放，让这段戈登河岸成为公众可亲近的空间。走近水边时，留意开阔草坪如何接到有植被的河岸，再到有顶步桥看河道的纵深。",
+      "steps": [
+        "从 Riverside Circle 入口出发",
+        "绕过草坪走向河边",
+        "到布莱尔基金会步桥折返，或过桥接绿道"
+      ],
+      "faq": {
+        "question": "不走过桥也能游玩吗？",
+        "answer": "可以。环道和游乐场都在贝克公园一侧，想延长散步再过桥。"
+      }
+    }
+  },
+  "gordon-river-greenway": {
+    "en": {
+      "background": "The greenway preserves a continuous strip of river habitat through urban Naples. Raised boards keep traffic above the roots and wet ground. Look down at the mangroves from the rail and up at the canopy where the trail turns inland.",
+      "steps": [
+        "Start at Goodlette-Frank Road",
+        "Pause at the first riverside lookout",
+        "Continue toward Baker Park or return the same way"
+      ],
+      "faq": {
+        "question": "Can I bring my dog?",
+        "answer": "The county allows dogs on a leash. Shorten the lead when passing other walkers or cyclists on the boardwalk."
+      }
+    },
+    "zh": {
+      "background": "绿道把那不勒斯市区的一段河岸生境连在一起。架高木栈道跨过树根与湿地。靠栏杆看红树林的根系，步道转向内侧时再抬头看树冠。",
+      "steps": [
+        "从 Goodlette-Frank Road 起步",
+        "到第一处河边观景点停留",
+        "继续走向贝克公园，或原路折返"
+      ],
+      "faq": {
+        "question": "可以带狗吗？",
+        "answer": "县公园允许带牵绳的狗。栈道上遇到行人和骑车者时，把牵绳收短。"
+      }
+    }
+  },
+  "clam-pass-park": {
+    "en": {
+      "background": "Clam Pass connects mangrove wetlands to the Gulf. The raised boardwalk carries visitors through the tidal habitat to the dunes. Watch how the scene changes from tangled roots and shade to open water and sand.",
+      "steps": [
+        "Enter from the Seagate Drive parking area",
+        "Follow the boardwalk through the mangroves",
+        "Reach the sand and allow time for the return boardwalk"
+      ],
+      "faq": {
+        "question": "Can I skip the long walk to the sand?",
+        "answer": "Check the free tram at the entrance. Confirm its return schedule before relying on it for the way back."
+      }
+    },
+    "zh": {
+      "background": "蛤蜊湾从红树林湿地延伸到墨西哥湾。架高栈道穿过潮汐生境，最后抵达沙丘。沿途留意景色如何从盘绕的树根和树荫变成开阔的海面与沙滩。",
+      "steps": [
+        "从 Seagate Drive 停车区进园",
+        "沿架高栈道走过红树林",
+        "到沙滩后为走回栈道预留时间"
+      ],
+      "faq": {
+        "question": "可以少走一点路到沙滩吗？",
+        "answer": "到入口查看免费接驳车。如果打算搭车返回，先问清末班时间。"
+      }
+    }
+  },
+  "vanderbilt-beach-park": {
+    "en": {
+      "background": "Vanderbilt developed as a public beach access amid North Naples' coastal hotels. The garage, pedestrian approach and dunes make the transition from the street to the shore easy to follow.",
+      "steps": [
+        "Park near the west end of Vanderbilt Beach Road",
+        "Take the signed public access past the dune edge",
+        "Walk the shore and return past the foot showers"
+      ],
+      "faq": {
+        "question": "When is parking easier in winter?",
+        "answer": "The county recommends arriving before 10 a.m. from January through March. Use the dedicated garage when spaces are available."
+      }
+    },
+    "zh": {
+      "background": "范德比尔特海滩公园是北那不勒斯酒店区之间的公共海滨入口。顺着停车楼、步行通道和沙丘的次序走，很容易从街道找到海边。",
+      "steps": [
+        "到 Vanderbilt Beach Road 西端附近停车",
+        "沿有标牌的公共入口走过沙丘边缘",
+        "沿海岸散步，回来时经过冲脚处"
+      ],
+      "faq": {
+        "question": "冬季几点好停车？",
+        "answer": "县公园建议 1 至 3 月在上午 10 点前到。停车楼有空位时可直接停进去。"
+      }
+    }
+  },
+  "delnor-wiggins-pass-state-park": {
+    "en": {
+      "background": "Florida acquired the site in 1970 and opened the state park in 1976. The pass takes its name from Joe Wiggins. Dune crossovers give a clear view of the divide between coastal vegetation and the exposed Gulf beach.",
+      "steps": [
+        "Pay at the entrance kiosk",
+        "Choose a signed open dune crossover",
+        "Walk the beach and return by the same crossover"
+      ],
+      "faq": {
+        "question": "Can I refill a bottle in the park?",
+        "answer": "Bring drinking water from town. The state park lists temporary restrooms and no drinking-water supply."
+      }
+    },
+    "zh": {
+      "background": "佛罗里达州于 1970 年取得这片土地，公园于 1976 年开放。水道以乔·威金斯命名。沿沙丘通道走，可以看清滨海植被与开阔沙滩的分界。",
+      "steps": [
+        "到入口自助机缴费",
+        "选一条有标牌的开放沙丘通道",
+        "散步后从原通道返回"
+      ],
+      "faq": {
+        "question": "园内可以补饮用水吗？",
+        "answer": "出发前在市区备好饮水。州立公园列有临时洗手间，园内无饮用水供应。"
+      }
+    }
+  },
+  "barefoot-beach-preserve": {
+    "en": {
+      "background": "The preserve protects a largely undeveloped barrier island. The beach is exposed to the Gulf while vegetation behind the dune absorbs wind and spray. Look at that narrow transition from a designated access path.",
+      "steps": [
+        "Follow Barefoot Beach Boulevard to the preserve entrance",
+        "Take the marked access to the Gulf shore",
+        "Turn back along the same open beach when ready"
+      ],
+      "faq": {
+        "question": "Can I bring a dog for a beach walk?",
+        "answer": "The county prohibits dogs in this preserve. Choose a dog-friendly trail such as Gordon River Greenway for a walk with your pet."
+      }
+    },
+    "zh": {
+      "background": "保护区保留了较少开发的屏障岛。沙滩直接迎向海湾，沙丘后方的植被挡住海风和飞沫。从指定入口观察这条狭窄的过渡带。",
+      "steps": [
+        "沿 Barefoot Beach Boulevard 到保护区入口",
+        "从标示通道到海湾岸边",
+        "走到合适的位置后沿开放沙滩折返"
+      ],
+      "faq": {
+        "question": "可以带狗走沙滩吗？",
+        "answer": "县方规定保护区禁止带狗。带宠物散步可选戈登河绿道等允许牵狗的步道。"
+      }
+    }
+  },
+  "naples-botanical-garden": {
+    "en": {
+      "background": "The garden brings tropical plants from different regions into designed landscapes alongside native Florida habitat. Compare the deliberate planting around the water-lily pools with the less formal vegetation on the lake path.",
+      "steps": [
+        "Pick up a map at the entrance",
+        "Visit the cultivated gardens and water-lily displays",
+        "Add the paved lake path or birding tower if time allows"
+      ],
+      "faq": {
+        "question": "Which areas are suitable for wheelchairs?",
+        "answer": "The garden lists accessible routes through the cultivated gardens and to the birding tower. Ask for the paved route on arrival."
+      }
+    },
+    "zh": {
+      "background": "植物园把不同地区的热带植物布置在主题园区，也保留佛州本地生境。先看睡莲池旁有层次的种植，再与湖边步道较自然的植被对照。",
+      "steps": [
+        "在入口拿导览图",
+        "走访主题展示园和睡莲池",
+        "时间充裕可加走湖滨铺装步道或去观鸟塔"
+      ],
+      "faq": {
+        "question": "轮椅可以到哪些区域？",
+        "answer": "园方列有通往主题展示园和观鸟塔的无障碍路线。入园时可请工作人员在图上指出铺装路线。"
+      }
+    }
+  },
+  "sugden-regional-park": {
+    "en": {
+      "background": "The park is organized around Lake Avalon, a freshwater recreation hub in East Naples. The gazebo and shoreline path place the lake in view even when the sailing facilities are quiet.",
+      "steps": [
+        "Start at Avalon Drive",
+        "Follow the shore toward the gazebo",
+        "Choose a lakeside picnic stop and retrace your route or continue around the lake"
+      ],
+      "faq": {
+        "question": "Does a walk require a sailing reservation?",
+        "answer": "A lakeside walk and a visit to the picnic area can be planned independently. Contact the park for sailing or water-skiing programs."
+      }
+    },
+    "zh": {
+      "background": "公园以东那不勒斯的淡水休闲水域阿瓦隆湖为中心。即使帆船区没有活动，也可以从凉亭和岸边步道看湖。",
+      "steps": [
+        "从 Avalon Drive 入园",
+        "沿湖岸走向凉亭",
+        "找一处湖边野餐点休息，再原路返回或继续绕湖"
+      ],
+      "faq": {
+        "question": "散步也要预约帆船活动吗？",
+        "answer": "走湖边步道和去野餐区可以单独安排。参加帆船或滑水活动则向园方查询。"
+      }
+    }
+  },
+  "freedom-park": {
+    "en": {
+      "background": "The county restored wetlands here by removing invasive vegetation and planting native species. The boardwalk and roofed pavilions let you compare the open lake, dense marsh plants and the vegetation along the higher ground.",
+      "steps": [
+        "Enter from Golden Gate Parkway during the operating season",
+        "Follow the boardwalk to a covered lookout",
+        "Extend the walk along the lake before returning to the entrance"
+      ],
+      "faq": {
+        "question": "Can I visit the exhibit building?",
+        "answer": "Plan for the outdoor boardwalk. The county lists the exhibit building as closed."
+      }
+    },
+    "zh": {
+      "background": "县方通过清除外来入侵植物并补种本地植物修复了这片湿地。走过栈道、站到有顶观景亭里，可以对照开阔湖面、茂密湿地植物与稍高处的植被。",
+      "steps": [
+        "开放季从 Golden Gate Parkway 入园",
+        "沿木栈道走到有顶观景亭",
+        "想多走一段就沿湖继续，再回入口"
+      ],
+      "faq": {
+        "question": "能进展览楼吗？",
+        "answer": "把行程安排在户外栈道。县方目前把展览楼列为关闭。"
+      }
+    }
+  },
+  "historic-palm-cottage": {
+    "en": {
+      "background": "Built in 1895, Palm Cottage gives a sense of the scale of early Naples homes. On a tour, compare the house's sheltered porch and room layout with the garden and the street outside.",
+      "steps": [
+        "Check in on 12th Avenue South",
+        "Explore Norris Gardens and the Smith Exhibit Hall before a late tour",
+        "Enter the cottage with the guide"
+      ],
+      "faq": {
+        "question": "Can I photograph the rooms?",
+        "answer": "Interior photography is prohibited in the cottage and Smith Exhibit Hall. Take exterior photographs from the garden or public sidewalk."
+      }
+    },
+    "zh": {
+      "background": "棕榈小屋建于 1895 年，能看出那不勒斯早期住宅的尺度。导览时把有遮蔽的门廊和室内格局，与外面的花园、街道放在一起看。",
+      "steps": [
+        "到南第十二大道签到",
+        "下午较晚的场次可先逛诺里斯花园和史密斯展厅",
+        "随导览员走进小屋"
+      ],
+      "faq": {
+        "question": "可以拍屋里的陈设吗？",
+        "answer": "小屋与史密斯展厅室内禁止拍摄。外观可以从花园或公共人行道取景。"
+      }
+    }
+  },
+  "cambier-park": {
+    "en": {
+      "background": "Cambier Park is part of Naples' civic core near City Hall. Its bandshell, lawn and recreation courts make it a gathering place. Look at how the open lawn keeps the stage visible from different approaches.",
+      "steps": [
+        "Enter on 8th Avenue South",
+        "Walk across the park past the bandshell and playground",
+        "Continue on foot to Fifth Avenue South"
+      ],
+      "faq": {
+        "question": "Where should we meet before walking downtown?",
+        "answer": "Use the bandshell or playground as a meeting point. Both are easier to describe than a particular street corner."
+      }
+    },
+    "zh": {
+      "background": "坎比尔公园毗邻市政厅，是老城中心的一处公共集会空间。露天舞台、草坪和运动场分布在园内。走向舞台时可以留意，从几条园路接近都能看到开阔草坪另一侧的舞台。",
+      "steps": [
+        "从南第八大道进园",
+        "经过露天舞台和游乐场穿过公园",
+        "步行接到南第五大道"
+      ],
+      "faq": {
+        "question": "约在公园哪里碰面好？",
+        "answer": "约在露天舞台或游乐场，找人时比约在某个不熟悉的街角方便。"
+      }
+    }
+  },
+  "corkscrew-swamp-sanctuary": {
+    "en": {
+      "background": "Audubon established the sanctuary in 1954 to protect the cypress forest. The boardwalk provides a cross-section of the wetland. Watch the bases of the cypress trunks and the changes in vegetation where the ground becomes wetter.",
+      "steps": [
+        "Check in at the visitor center",
+        "Follow the signed boardwalk into the cypress stands",
+        "Pause at open views before returning to the center"
+      ],
+      "faq": {
+        "question": "Is this a quick stop between two city sights?",
+        "answer": "Treat it as a separate inland outing. Reserve your entry and leave enough time for a slow boardwalk walk with stops."
+      }
+    },
+    "zh": {
+      "background": "奥杜邦协会于 1954 年设立保护区，保护落羽杉林。栈道横穿不同湿地。看落羽杉树干贴近水面的位置，留意脚下越湿的地方植物有什么变化。",
+      "steps": [
+        "到游客中心签到",
+        "沿有指示的栈道进入落羽杉林",
+        "在视野开阔处停留，再返回游客中心"
+      ],
+      "faq": {
+        "question": "可以夹在两个市区景点之间快速逛完吗？",
+        "answer": "把它安排成单独一趟内陆行程更从容。先预约入场时段，留出走栈道和中途停留的时间。"
+      }
+    }
+  },
+  "fifth-avenue-south": {
+    "en": {
+      "background": "The avenue grew into a commercial main street as Naples expanded inland from its early coastal district. Walk at shopfront level to see how doorways, awnings and outdoor tables give each block its rhythm.",
+      "steps": [
+        "Start beside Cambier Park",
+        "Walk the commercial blocks on Fifth Avenue South",
+        "Finish at the theater or turn back via a parallel street"
+      ],
+      "faq": {
+        "question": "Where should I set the map for a show?",
+        "answer": "Use the venue's street number. For The Naples Players, enter 701 5th Avenue South."
+      }
+    },
+    "zh": {
+      "background": "随着那不勒斯从早期滨海街区向内陆发展，这条大道逐渐成为商业主街。贴着店面慢走，留意每个街区的门廊、遮阳篷与户外餐桌如何改变街道的节奏。",
+      "steps": [
+        "从坎比尔公园旁起步",
+        "沿南第五大道走过商业街区",
+        "到剧院结束，或从平行街道绕回"
+      ],
+      "faq": {
+        "question": "看演出该导航到哪？",
+        "answer": "直接输入演出场馆的门牌。去那不勒斯剧团剧院用南第五大道 701 号。"
+      }
+    }
+  },
+  "golisano-childrens-museum-of-naples": {
+    "en": {
+      "background": "The museum was designed around hands-on learning. Its exhibit spaces invite children to move between make-believe settings and play stations. Observe which setups they return to, then give those spots more time.",
+      "steps": [
+        "Start at the Livingston Road museum entrance",
+        "Choose two play exhibits and leave time to repeat favorites",
+        "Finish at another exhibit after a short break"
+      ],
+      "faq": {
+        "question": "Does a first visit need to cover every room?",
+        "answer": "Choose a few exhibits by age and interest. Give children time to repeat a favorite before moving to another floor."
+      }
+    },
+    "zh": {
+      "background": "儿童博物馆以动手体验为出发点。展区让孩子在不同的模拟场景和互动设施之间切换。看孩子愿意回到哪一处，再把时间多留给那个展项。",
+      "steps": [
+        "从 Livingston Road 的馆门进场",
+        "先选两个互动展项，留时间再玩一轮最喜欢的",
+        "休息片刻后再看另一个展项"
+      ],
+      "faq": {
+        "question": "第一次要把所有展厅逛完吗？",
+        "answer": "按年龄和兴趣先挑几个展项。换楼层前，留时间让孩子再玩一次最喜欢的。"
+      }
+    }
+  },
+  "holocaust-museum-cohen-education-center": {
+    "en": {
+      "background": "The museum uses photographs, artifacts and personal accounts to teach the Holocaust through individual lives. Read the labels alongside the objects to see when and where each story took place.",
+      "steps": [
+        "Check in at the museum entrance",
+        "Follow the exhibition sequence with time to read the personal accounts",
+        "Leave time to discuss the exhibits before heading out"
+      ],
+      "faq": {
+        "question": "How should I prepare a child for the exhibits?",
+        "answer": "Read the museum's exhibition overview together and choose the visit length around the child's age and attention."
+      }
+    },
+    "zh": {
+      "background": "博物馆用照片、实物和个人讲述介绍大屠杀的历史。看展品时连同旁边的说明一起读，留意每段故事发生的地点和年代。",
+      "steps": [
+        "到博物馆入口签到",
+        "依展览顺序走，留时间读人物故事",
+        "参观后安排一点时间交流再离开"
+      ],
+      "faq": {
+        "question": "带孩子去之前怎么准备？",
+        "answer": "先一起读馆方的展览简介，再按孩子的年龄和专注时间安排停留长短。"
+      }
+    }
+  },
+  "naples-city-dock": {
+    "en": {
+      "background": "The city dock serves working marina traffic on Naples Bay. Look for the division between public shore access and fingers leading to berths. It is a useful contrast with the Gulf-facing sightseeing pier.",
+      "steps": [
+        "Follow 12th Avenue South east to the bay",
+        "Walk along the marked public waterfront access",
+        "Meet your boat operator at the assigned check-in if booked"
+      ],
+      "faq": {
+        "question": "Is this the same dock as Naples Pier?",
+        "answer": "The city dock is on Naples Bay at 880 12th Avenue South. Naples Pier is at the Gulf end of the same avenue."
+      }
+    },
+    "zh": {
+      "background": "市政船坞位于那不勒斯湾，仍有船艇进出。观察公共水岸通道与通往泊位的支栈桥如何分开，和面向墨西哥湾的观光码头对照着看。",
+      "steps": [
+        "沿南第十二大道向东走到湾边",
+        "走有标示的公共水岸通道",
+        "有船游预约就到指定签到处集合"
+      ],
+      "faq": {
+        "question": "这里和那不勒斯码头是同一站吗？",
+        "answer": "市政船坞在那不勒斯湾一侧，地址是南第十二大道 880 号。观光码头在同一条大道的墨西哥湾一端。"
+      }
+    }
+  },
+  "naples-depot-museum": {
+    "en": {
+      "background": "The restored Seaboard Air Line passenger depot dates from the rail expansion of the 1920s. Look at the long facade and trackside setting before heading inside to see how transport shaped the region.",
+      "steps": [
+        "Enter the depot on Fifth Avenue South",
+        "Walk the transportation galleries",
+        "Finish outside at the station facade and displayed rail equipment"
+      ],
+      "faq": {
+        "question": "Can I also see model trains on the same ticket?",
+        "answer": "Check the separate Naples Train Museum schedule if model trains are the focus of your visit. The Depot Museum covers regional transport history."
+      }
+    },
+    "zh": {
+      "background": "修复后的海岸航空线铁路客运站来自 20 世纪 20 年代的铁路扩张期。入馆前先看狭长的站房外观与轨道一侧，再进馆看交通怎样改变当地的发展。",
+      "steps": [
+        "从南第五大道的站房进馆",
+        "走访交通展厅",
+        "最后在户外看站房外观与陈列的铁路设备"
+      ],
+      "faq": {
+        "question": "想看模型火车要怎么安排？",
+        "answer": "主要想看模型火车的话，请查另设的那不勒斯模型火车馆的开放时间。老站博物馆以地区交通史为主。"
+      }
+    }
+  },
+  "naples-pier": {
+    "en": {
+      "background": "A pier has been a landmark at the Gulf end of 12th Avenue South since 1888. Hurricane Ian damaged the structure in 2022. While it is rebuilt, use the public approaches to see how the pier lines up with the Old Naples street grid.",
+      "steps": [
+        "Approach from 12th Avenue South",
+        "Use the signed public beach route outside the work zone",
+        "Head inland to Historic Palm Cottage or Third Street South"
+      ],
+      "faq": {
+        "question": "Can I walk onto the deck?",
+        "answer": "The deck is closed for reconstruction. Follow city signage around the beach approach and stay outside work areas."
+      }
+    },
+    "zh": {
+      "background": "自 1888 年起，南第十二大道的海湾尽头便有码头这一地标。2022 年飓风伊恩损坏了结构。重建期间，从公共通道仍可了解码头与老城街网之间的轴线关系。",
+      "steps": [
+        "沿南第十二大道走向海边",
+        "走施工区外有标牌的公共沙滩通道",
+        "转回内陆到历史棕榈小屋或南第三街"
+      ],
+      "faq": {
+        "question": "可以走上栈桥吗？",
+        "answer": "栈桥重建期间关闭。经沙滩入口时按市政标牌走，留在施工范围之外。"
+      }
+    }
+  },
+  "north-collier-regional-park": {
+    "en": {
+      "background": "The county developed the Livingston Road site as a regional recreation hub. Fields, walking paths and separate recreation facilities spread across the grounds. Pick the area that matches your outing before choosing where to park.",
+      "steps": [
+        "Enter from Livingston Road",
+        "Park next to the facility you plan to use",
+        "Add a walk along the park paths before leaving"
+      ],
+      "faq": {
+        "question": "Can I park once for the park and the children's museum?",
+        "answer": "The sites are close together and have separate entrances. Navigate to the exact venue if you're carrying gear or visiting with small children."
+      }
+    },
+    "zh": {
+      "background": "县方在 Livingston Road 开设这座区域休闲公园。运动场、步道和各项休闲设施分布在园区不同位置。先决定要去的区域，再找离它最近的停车位。",
+      "steps": [
+        "从 Livingston Road 进园",
+        "把车停在计划使用的设施旁",
+        "离开前沿园内步道加一段散步"
+      ],
+      "faq": {
+        "question": "公园和儿童博物馆能共用一次停车吗？",
+        "answer": "两处相距不远，各有各的入口。带装备或带小孩时，直接导航到这次要去的门口更方便。"
+      }
+    }
+  },
+  "revs-institute": {
+    "en": {
+      "background": "The Miles Collier Collections document the development of road and racing cars. Compare the nose, cabin and wheel placement on cars from different eras to see how engineering priorities shaped the bodywork.",
+      "steps": [
+        "Check in at your timed entry on Horseshoe Drive South",
+        "Choose a gallery that matches your interests",
+        "Ask a station guide about one car before comparing it with the next"
+      ],
+      "faq": {
+        "question": "Can I buy a ticket when I arrive?",
+        "answer": "Book online before making the drive. Entry is timed and the last regular slot is at 2 p.m."
+      }
+    },
+    "zh": {
+      "background": "迈尔斯·科利尔馆藏记录了公路车与赛车的发展。把不同时期车款的车头、座舱和车轮位置放在一起看，就能看出设计需求如何改变车身。",
+      "steps": [
+        "按预约时段到 Horseshoe Drive South 签到",
+        "选一个最感兴趣的展区",
+        "请展区讲解员介绍一辆车，再看相邻车型作对照"
+      ],
+      "faq": {
+        "question": "到了再买票可以吗？",
+        "answer": "出发前在线预订。馆方分时段入场，常规最晚场次为 14:00。"
+      }
+    }
+  },
+  "river-park-aquatic-center": {
+    "en": {
+      "background": "The city added the aquatic center to River Park's neighborhood recreation facilities. Look at how swimming lanes and play features serve two different kinds of outing within the same pool site.",
+      "steps": [
+        "Enter on 11th Street North",
+        "Check in for the swim session that fits your group",
+        "Use the designated lap or recreation area before changing to leave"
+      ],
+      "faq": {
+        "question": "Can I assume lap lanes are open during family swim?",
+        "answer": "Check the city pool schedule first. Use the posted session and lane assignments for the kind of swimming you want."
+      }
+    },
+    "zh": {
+      "background": "市政府把水上中心纳入河滨公园社区休闲设施。在同一个泳池场地，泳道和戏水设施分别满足训练与家庭游玩的需求。",
+      "steps": [
+        "从北第十一街入场",
+        "按同行者需求签到参加游泳时段",
+        "到指定泳道或戏水区活动，结束后再更衣离开"
+      ],
+      "faq": {
+        "question": "家庭戏水时段也能游泳道吗？",
+        "answer": "先查市政泳池时刻表，再按当天标示的时段和泳道分配安排。"
+      }
+    }
+  },
+  "the-baker-museum": {
+    "en": {
+      "background": "The museum opened in 2000 on the arts campus now known as Artis—Naples. The route from campus courtyard to galleries links the building to the performing arts venues next door. Inside, compare a permanent-collection work with a piece in the current exhibition.",
+      "steps": [
+        "Enter the arts campus on Pelican Bay Boulevard",
+        "Start with the exhibition you came to see",
+        "Leave by the public courtyard and look back at the facade"
+      ],
+      "faq": {
+        "question": "Will a concert ticket also get me into an exhibition?",
+        "answer": "Check the museum and concert bookings separately on the Artis—Naples calendar. Each event lists its own terms."
+      }
+    },
+    "zh": {
+      "background": "博物馆于 2000 年在现称 Artis—Naples 的艺术园区开放。从庭院进展厅时能看到馆舍与邻近演艺场馆的关系。入馆后可选一件馆藏作品，与当期展览中的作品对照。",
+      "steps": [
+        "从 Pelican Bay Boulevard 进入艺术园区",
+        "先看最想看的展览",
+        "经公共庭院离馆，回头看建筑立面"
+      ],
+      "faq": {
+        "question": "音乐会票也能进艺术展吗？",
+        "answer": "在 Artis—Naples 日历分别看美术馆和演出票务，两项活动各自列明入场条件。"
+      }
+    }
+  },
+  "the-naples-players": {
+    "en": {
+      "background": "The community theater traces its history to 1953. The Fifth Avenue South frontage brings the playhouse onto the main street. Look at the marquee before going inside to see how the venue fits among the neighboring storefronts.",
+      "steps": [
+        "Walk to the theater at number 701",
+        "Check the marquee and collect tickets if needed",
+        "Enter before curtain time and continue along Fifth Avenue after the show"
+      ],
+      "faq": {
+        "question": "When should I book dinner if I have a ticket?",
+        "answer": "Check the show's doors and curtain times first. Leave time to walk from the restaurant and find your seat."
+      }
+    },
+    "zh": {
+      "background": "社区剧团的历史可追溯到 1953 年。剧院正面朝向南第五大道主街。入场前看看演出招牌和相邻店面，可以看出剧院怎样融入街区。",
+      "steps": [
+        "走到 701 号剧院",
+        "看场次招牌，按需取票",
+        "开演前入场，结束后再沿南第五大道散步"
+      ],
+      "faq": {
+        "question": "买了演出票，晚餐订几点合适？",
+        "answer": "先查剧院开门和开演时间，再给从餐厅走到剧院及找座位留出时间。"
+      }
+    }
+  },
+  "third-street-south": {
+    "en": {
+      "background": "This part of Old Naples grew around early activity near the pier. Its planted courtyards and low storefronts make it easy to see how shopping streets sit next to the historic residential blocks.",
+      "steps": [
+        "Start near 12th Avenue South",
+        "Walk north along Third Street past the planted courtyards",
+        "Return toward Palm Cottage for a scheduled tour"
+      ],
+      "faq": {
+        "question": "Can I visit the shops before a cottage tour?",
+        "answer": "Yes. Use 12th Avenue South to link the street to the cottage, and allow time to check in for your tour."
+      }
+    },
+    "zh": {
+      "background": "这片老城街区从码头附近的早期聚落逐渐发展。沿街有低层店面和种满花木的小庭院，旁边就是保留旧宅的住宅街区。",
+      "steps": [
+        "从南第十二大道附近起步",
+        "沿南第三街往北走，经过有花木的庭院",
+        "若预约了老宅导览，再转回历史棕榈小屋"
+      ],
+      "faq": {
+        "question": "老宅导览前能先逛街吗？",
+        "answer": "可以。走南第十二大道就能把两处串起来，给导览签到留出时间。"
+      }
+    }
+  },
+  "tin-city": {
+    "en": {
+      "background": "Tin City's waterside buildings reflect the working waterfront that preceded today's retail district. Notice the metal roofs and the narrow passageways between sheds, then step out to the water to understand why the buildings face the dock.",
+      "steps": [
+        "Enter the shops from Fifth Avenue South",
+        "Walk between the metal-roofed buildings toward the water",
+        "Find the assigned slip separately if boarding a cruise"
+      ],
+      "faq": {
+        "question": "Do all cruises use the same boarding point?",
+        "answer": "Use the address or slip on your booking. The public shopping entrance is a useful landmark, and individual departures have their own check-in locations."
+      }
+    },
+    "zh": {
+      "background": "锡城水边的建筑保留了昔日作业码头的痕迹。先看金属屋顶和棚屋间的窄通道，再走到水边，就能理解建筑为什么朝向码头。",
+      "steps": [
+        "从南第五大道走进店铺区",
+        "在铁皮屋顶建筑间穿行到水边",
+        "要乘船的话，再到该班船的指定泊位"
+      ],
+      "faq": {
+        "question": "所有游船都在同一处上船吗？",
+        "answer": "按订单上的地址或泊位找。店铺公共入口可作为地标，各班船另有指定签到点。"
+      }
+    }
+  },
+  "wonder-gardens": {
+    "en": {
+      "background": "Wonder Gardens began as a roadside attraction in the 1930s. The garden now lets visitors follow paths between tropical plantings and animal habitats. Notice how foliage creates shade and visual separation between viewing areas.",
+      "steps": [
+        "Enter from Old 41 Road",
+        "Follow the planted paths to the animal viewing areas",
+        "Revisit a favorite habitat before exiting"
+      ],
+      "faq": {
+        "question": "Can I feed the animals from the path?",
+        "answer": "Follow the keeper's instructions and the marked viewing areas. Ask onsite about any scheduled feeding programs."
+      }
+    },
+    "zh": {
+      "background": "奇趣花园始于 20 世纪 30 年代的公路沿线景点。如今沿园路可在热带植物和动物栖息区间穿行。留意茂密的植物怎样提供树荫，又怎样隔开各观赏区。",
+      "steps": [
+        "从 Old 41 Road 入园",
+        "沿种有植物的园路走到动物观赏区",
+        "离园前可回到最想再看的一处"
+      ],
+      "faq": {
+        "question": "可以站在路边喂动物吗？",
+        "answer": "按饲养员指引在标示区域观看。如想了解喂食活动，可在园内查询当天安排。"
+      }
+    }
+  },
+  "via-miramar-park": {
+    "en": {
+      "background": "Via Miramar provides public Gulf access in Park Shore just north of Doctor's Pass. Notice how the marked path passes between developed properties and coastal vegetation to reach an open shore.",
+      "steps": [
+        "Leave Gulf Shore Boulevard North at Via Miramar",
+        "Use the marked pedestrian approach to the sand",
+        "Return by the same entrance to reach the rinse area"
+      ],
+      "faq": {
+        "question": "Does this beach access have somewhere to rinse off?",
+        "answer": "Yes. The entrance has foot rinsing and a shower. Return by Via Miramar to use them."
+      }
+    },
+    "zh": {
+      "background": "米拉玛公园是 Park Shore 一带的公共海湾入口，位于多克特通道以北。沿带标示的通道走，可以看到步道如何从建筑与滨海植被之间通向开阔海岸。",
+      "steps": [
+        "从 Gulf Shore Boulevard North 转入 Via Miramar",
+        "沿标示的步行通道到沙滩",
+        "从原入口返回冲脚区"
+      ],
+      "faq": {
+        "question": "这里有冲脚的地方吗？",
+        "answer": "有。入口配有冲脚和冲洗设施，走 Via Miramar 原路回来即可使用。"
+      }
+    }
+  },
+  "naples-zoo": {
+    "en": {
+      "background": "The site began as botanist Henry Nehrling's plant collection in 1919. On the zoo loop, pay attention to the mature plantings between animal habitats. Those stretches still give the walk its botanical-garden character.",
+      "steps": [
+        "Pick up the zoo map at the Goodlette-Frank Road entrance",
+        "Follow the loop through the planted paths and animal habitats",
+        "Time a stop around an animal talk on the day's schedule"
+      ],
+      "faq": {
+        "question": "Should I check the program before starting the loop?",
+        "answer": "Yes. Pick one animal talk to anchor the walk, then choose nearby habitats so you can reach it on time."
+      }
+    },
+    "zh": {
+      "background": "这片园地始于植物学家亨利·内尔林 1919 年建立的植物收藏。沿动物园环道走时，留意动物展区之间成龄的花木，这些路段仍有老植物园的气息。",
+      "steps": [
+        "在 Goodlette-Frank Road 入口拿园区图",
+        "沿环道穿过园路和动物展区",
+        "按当天安排挑一场讲解停下来听"
+      ],
+      "faq": {
+        "question": "走环道前有必要先看活动表吗？",
+        "answer": "可以先选一场最想听的动物讲解，再按时间安排附近展区，方便准时到场。"
+      }
+    }
+  },
+  "tigertail-beach-park": {
+    "en": {
+      "background": "Tigertail shows how an active lagoon and barrier shore sit side by side on Marco Island. The developed park overlooks a sheltered water edge. Look across to the more exposed outer shore and notice how different the two sides feel.",
+      "steps": [
+        "Start at the public facilities off Hernando Drive",
+        "Walk to the lagoon edge for an overview",
+        "Use only the posted route if continuing to the outer shore"
+      ],
+      "faq": {
+        "question": "Can I rely on the concessions for drinks?",
+        "answer": "Bring water with you. The county lists the concessions as closed until further notice."
+      }
+    },
+    "zh": {
+      "background": "虎尾海滩呈现了马可岛上潟湖与外海沙洲并排的景观。园区面对有遮蔽的水岸，隔水望向更开阔的外侧海岸，可以看出两边环境的差异。",
+      "steps": [
+        "从 Hernando Drive 旁的公共设施区起步",
+        "走到潟湖岸边先看全景",
+        "若继续去外海侧，只走现场有标示的通道"
+      ],
+      "faq": {
+        "question": "可以现场买水吗？",
+        "answer": "自己带上饮水。县方公告列明餐饮售卖点暂时关闭。"
+      }
+    }
+  },
+  "rookery-bay-environmental-learning-center": {
+    "en": {
+      "background": "The center interprets the estuarine landscape protected by Rookery Bay's research reserve. Begin with the aquarium and exhibits to connect the small habitats on display with the larger system where fresh water meets the sea.",
+      "steps": [
+        "Enter the center on Tower Road",
+        "Start with the aquarium and estuary exhibits",
+        "Use the reserve's notices before continuing to another trail site"
+      ],
+      "faq": {
+        "question": "Does the learning center ticket include a walk on the Briggs Boardwalk?",
+        "answer": "Plan the indoor visit on its own. The reserve lists the Briggs Boardwalk as closed for renovation."
+      }
+    },
+    "zh": {
+      "background": "学习中心介绍鲁克里湾研究保护区守护的河口景观。先看水族展示和展板，把小尺度的生境与淡水入海形成的整个水域联系起来。",
+      "steps": [
+        "从 Tower Road 进入学习中心",
+        "先看水族展示和河口展区",
+        "要接着去保护区其他步道，先查管理方的通行公告"
+      ],
+      "faq": {
+        "question": "去学习中心能顺便走布里格斯栈道吗？",
+        "answer": "可以先单独安排室内参观。保护区公告列明布里格斯栈道因整修关闭。"
+      }
+    }
+  },
+  "collier-museum-at-government-center": {
+    "en": {
+      "background": "The county museum combines local history galleries with outdoor displays among native plantings. Moving from the interior timeline to the grounds helps connect objects in the galleries to the region's built and natural landscape.",
+      "steps": [
+        "Follow museum signs from the Government Center parking area",
+        "Read the local history sequence indoors",
+        "Finish along the landscaped outdoor exhibit paths"
+      ],
+      "faq": {
+        "question": "Is this the same museum as the Naples Depot?",
+        "answer": "Both are part of Collier County Museums. Government Center covers county history, and the Depot focuses on rail and other transportation."
+      }
+    },
+    "zh": {
+      "background": "县博物馆将地方史展厅与本地植物间的户外展陈放在一起。先通过展厅梳理时间线，再去户外看展件，可以把馆内文物与当地建筑和自然环境联系起来。",
+      "steps": [
+        "从县政府中心停车区按馆方标牌走",
+        "在室内按时间顺序看地方史展览",
+        "最后沿园内小径看户外展件"
+      ],
+      "faq": {
+        "question": "这里是那不勒斯老站博物馆吗？",
+        "answer": "两馆都属于科利尔县博物馆体系。政府中心馆讲县史，老站馆聚焦铁路与其他交通。"
+      }
+    }
+  }
+}
