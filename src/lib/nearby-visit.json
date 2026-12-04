@@ -1,0 +1,374 @@
+{
+  "baker-park": {
+    "en": {
+      "feature": "Blair Foundation Bridge and the riverside lawn",
+      "tip": "For a short family outing, stay on the lawn and playground side of the river. Bikes also use the bridge, so step out of the travel lane when you stop to look over the rail.",
+      "highlight": "From the river side, look back toward the playground to see how the loop keeps the active parts of the park close together."
+    },
+    "zh": {
+      "feature": "布莱尔基金会步桥与河畔草坪",
+      "tip": "带孩子短游的话，把时间留在草坪和游乐场这一侧。步桥也有自行车通行，靠栏杆看河时留出通道。",
+      "highlight": "走到河边再回望游乐场，看园内环道如何把活动区串在一起。"
+    }
+  },
+  "gordon-river-greenway": {
+    "en": {
+      "feature": "Raised mangrove boardwalks and river overlooks",
+      "tip": "Start at the Goodlette-Frank Road trailhead if your group wants an out-and-back. Use the first riverside overlook as a turnaround so everyone can judge the return distance.",
+      "highlight": "At the overlooks, compare the open channel with the lower, root-filled shoreline beside the boardwalk."
+    },
+    "zh": {
+      "feature": "架高红树林栈道与河景观景台",
+      "tip": "想原路往返，可从 Goodlette-Frank Road 步道口出发。把第一处河边观景台当折返点，比较好把握回程距离。",
+      "highlight": "在观景台对照开阔河道和栈道旁遍布根系的低岸。"
+    }
+  },
+  "clam-pass-park": {
+    "en": {
+      "feature": "Mangrove tunnel, beach tram and Gulf shoreline",
+      "tip": "The shaded boardwalk and open beach feel like two different stops. Carry what you can comfortably take back on foot, even if you plan to use the tram on the way out.",
+      "highlight": "The change in light at the end of the walkway makes the transition from mangroves to dunes especially clear."
+    },
+    "zh": {
+      "feature": "红树林林荫通道、海滩接驳车与海湾岸线",
+      "tip": "林荫栈道和开阔沙滩各有景色。即使去程打算搭接驳车，也按自己能步行带回的分量收拾行李。",
+      "highlight": "走到栈道末端，光线一下变亮，可以清楚感受到红树林到沙丘的变化。"
+    }
+  },
+  "vanderbilt-beach-park": {
+    "en": {
+      "feature": "Public dune crossing and a broad sunset horizon",
+      "tip": "Use the garage as your return landmark after walking the beach. If sunset is the goal, leave time to walk from the shore to the garage before driving out.",
+      "highlight": "The main access makes it easy to find the same way back after a walk along the beach."
+    },
+    "zh": {
+      "feature": "公共沙丘通道与开阔的日落地平线",
+      "tip": "散步时记住停车楼所在入口。专程看日落的话，给从岸边走回停车楼和开车离场留出时间。",
+      "highlight": "主入口好辨认，沿沙滩走出一段后也方便找回原路。"
+    }
+  },
+  "delnor-wiggins-pass-state-park": {
+    "en": {
+      "feature": "Coastal dunes and the Gulf side of Wiggins Pass",
+      "tip": "Separate a shore walk from a boat-ramp outing when you plan the visit. Follow the park's current signs for the open crossover and return to that same access point.",
+      "highlight": "Look at the changing shoreline from an open crossing. Stay on the path through dune vegetation."
+    },
+    "zh": {
+      "feature": "滨海沙丘与威金斯通道的墨西哥湾一侧",
+      "tip": "规划时先决定是去海岸散步还是到下水坡道。按园内标牌走开放的沙滩通道，回程认同一个入口。",
+      "highlight": "从开放通道看海岸线的变化，穿过沙丘植被时留在步道上。"
+    }
+  },
+  "barefoot-beach-preserve": {
+    "en": {
+      "feature": "Barrier-island dunes and shorebird habitat",
+      "tip": "Navigate to the preserve rather than the similarly named beach access. Walk the shore at a pace that leaves room for feeding shorebirds and use marked crossings around the dunes.",
+      "highlight": "From the designated crossing, take in the dune plants on one side and the open beach on the other."
+    },
+    "zh": {
+      "feature": "屏障岛沙丘与滨鸟生境",
+      "tip": "导航时选自然保护区，留意旁边还有同名的海滩入口。沿岸慢走，给觅食的滨鸟留出距离，穿越沙丘走标示通道。",
+      "highlight": "站在指定通道上，两侧分别是沙丘植被和开阔沙滩。"
+    }
+  },
+  "naples-botanical-garden": {
+    "en": {
+      "feature": "Water lilies, tropical plantings and a Florida lake path",
+      "tip": "Make the cultivated gardens the core of a short visit. Add the lakeside walk when you have time to go beyond the water-lily pools.",
+      "highlight": "The plantings around the pools reward slow, close observation. The lake path opens the view back out."
+    },
+    "zh": {
+      "feature": "睡莲、热带植物与佛州湖滨步道",
+      "tip": "短游先逛主题展示园。想看完睡莲池再多走一段，就加上湖滨步道。",
+      "highlight": "池边的植物适合停下来细看，走到湖滨步道视野又开阔起来。"
+    }
+  },
+  "sugden-regional-park": {
+    "en": {
+      "feature": "Freshwater walks and picnic spots around Lake Avalon",
+      "tip": "Plan a lakeside walk around a gazebo or picnic stop. If sailing or water-skiing is the reason for the trip, arrange the activity before building the rest of your day around it.",
+      "highlight": "Lake Avalon provides a different backdrop from the Gulf beaches. The gazebo makes a handy focal point along the shore."
+    },
+    "zh": {
+      "feature": "阿瓦隆湖的淡水湖滨步道与野餐点",
+      "tip": "沿湖散步时可把凉亭或野餐区设为休息点。专程来帆船或滑水的话，先安排活动，再围绕场次排当天的行程。",
+      "highlight": "阿瓦隆湖的景致与海湾沙滩不同，沿岸走时凉亭是个好辨认的地标。"
+    }
+  },
+  "freedom-park": {
+    "en": {
+      "feature": "Restored wetlands and roofed boardwalk lookouts",
+      "tip": "Keep the visit centered on the outdoor boardwalk. A covered pavilion makes a natural turnaround for a short wetland walk; continue around the lake if the group wants more time outdoors.",
+      "highlight": "Use the covered lookouts to compare open water with the dense vegetation at the lake margin."
+    },
+    "zh": {
+      "feature": "修复后的湿地与有顶栈道观景亭",
+      "tip": "把户外栈道作为游览主线。短游可以走到有顶观景亭折返，想多在户外待一会儿再沿湖继续。",
+      "highlight": "在有顶观景亭里，可同时看到开阔水面和湖缘茂密的植物。"
+    }
+  },
+  "historic-palm-cottage": {
+    "en": {
+      "feature": "An 1895 house, its sheltered porch and Norris Gardens",
+      "tip": "Set the house tour first, then fit the garden and exhibit hall around your check-in. The house stands close to Third Street South, so keep time for a short Old Naples walk afterward.",
+      "highlight": "From the garden, look at the scale of the porch before going inside to see the room layout."
+    },
+    "zh": {
+      "feature": "1895 年老宅、有遮蔽的门廊与诺里斯花园",
+      "tip": "先定老宅导览时段，再在签到前后安排花园和展厅。小屋离南第三街近，导览结束后还可以留一段老城散步时间。",
+      "highlight": "从花园先看门廊的尺度，再随导览进入室内看格局。"
+    }
+  },
+  "cambier-park": {
+    "en": {
+      "feature": "Open-air stage, civic lawn and playground",
+      "tip": "Use the bandshell as an easy meeting point. Families can spend time at the playground first, then walk to Fifth Avenue South when everyone is ready to move on.",
+      "highlight": "The bandshell opens onto a broad lawn, giving the park a clear meeting point away from the surrounding streets."
+    },
+    "zh": {
+      "feature": "露天舞台、市中心草坪与游乐场",
+      "tip": "约人时以露天舞台为地标。带孩子可以先玩游乐场，等大家准备好再一起步行到南第五大道。",
+      "highlight": "露天舞台前是开阔草坪，从周边街道进园后很容易认出这处会合点。"
+    }
+  },
+  "corkscrew-swamp-sanctuary": {
+    "en": {
+      "feature": "Old-growth bald cypress on a 2.25-mile boardwalk",
+      "tip": "Anchor this inland outing around the visitor-center entry time. Pack drinking water and leave time to stop quietly at openings in the cypress canopy.",
+      "highlight": "Pause at breaks in the canopy. The boardwalk gives you a close look at old cypress trunks without stepping into the wetland."
+    },
+    "zh": {
+      "feature": "约 3.6 公里栈道与老龄落羽杉林",
+      "tip": "把这趟内陆之旅围绕游客中心的入场时段来排。带好饮水，走到落羽杉林视野开阔的地方时，留时间安静观察。",
+      "highlight": "走到树冠开阔处停一下。站在栈道上就能近看老落羽杉树干。"
+    }
+  },
+  "fifth-avenue-south": {
+    "en": {
+      "feature": "Historic commercial blocks and sidewalk dining",
+      "tip": "Walk downtown from Cambier Park and decide where to stop as you go. Bookings for dinner or a show work best as the final anchor, with a street number for the venue.",
+      "highlight": "Notice how awnings and restaurant patios bring activity right up to the sidewalk."
+    },
+    "zh": {
+      "feature": "老城商业街区与沿街餐座",
+      "tip": "从坎比尔公园走向市区，边走边挑停留点。已订晚餐或演出的话，把该场所作为终点，并记好门牌号。",
+      "highlight": "留意遮阳篷和餐厅露台怎样把街区活动延伸到人行道边。"
+    }
+  },
+  "golisano-childrens-museum-of-naples": {
+    "en": {
+      "feature": "Play-based galleries for a hands-on family visit",
+      "tip": "Let children choose a favorite exhibit and leave time to try it again. A short break before the next floor often works better than rushing between every room.",
+      "highlight": "Choose exhibits by the kind of play your child enjoys, from pretend settings to tasks they can try by hand."
+    },
+    "zh": {
+      "feature": "适合亲子动手体验的互动展厅",
+      "tip": "让孩子先选出一个最喜欢的展项，留时间再玩一次。换楼层前休息片刻，逛起来比赶着走遍每间展厅更从容。",
+      "highlight": "按孩子喜欢的玩法挑展项，可从角色扮演场景逛到能动手操作的区域。"
+    }
+  },
+  "holocaust-museum-cohen-education-center": {
+    "en": {
+      "feature": "Personal accounts and artifacts that put individual lives in context",
+      "tip": "Build time into the visit for reading and reflection. With children, start with the exhibition overview and choose a pace that suits the group.",
+      "highlight": "Read the name and place on an exhibit label before moving on to the next object. That gives each account its own context."
+    },
+    "zh": {
+      "feature": "用个人讲述与实物理解历史中的个体经历",
+      "tip": "给阅读和思考留出时间。带孩子时，先一起看展览简介，再按同行者的感受调整参观节奏。",
+      "highlight": "看完展品后，先读说明上的人物与地点再往下走，每段讲述都会更清楚。"
+    }
+  },
+  "naples-city-dock": {
+    "en": {
+      "feature": "Working marina and public views of Naples Bay",
+      "tip": "Use the marina address for a charter and confirm the check-in instructions on your booking. If you only want the bay view, stay on the public waterfront approaches.",
+      "highlight": "Look down the line of boat slips from the public approach to see the water side of the marina."
+    },
+    "zh": {
+      "feature": "运营中的船艇码头与那不勒斯湾公共观景点",
+      "tip": "参加船游时用市政船坞地址导航，并按订单指引签到。只想看湾景的话，沿公共水岸通道走就可以。",
+      "highlight": "从公共通道顺着一排船艇泊位望过去，可看清码头朝向水域的一面。"
+    }
+  },
+  "naples-depot-museum": {
+    "en": {
+      "feature": "A restored railway depot with indoor and outdoor transport exhibits",
+      "tip": "Start by looking at the station from the street, then move inside for the transportation exhibits. Give the outdoor rail equipment its own stop on the way out.",
+      "highlight": "The platform side helps explain the depot’s long footprint. Compare it with the larger equipment displayed outdoors."
+    },
+    "zh": {
+      "feature": "修复后的铁路车站与室内外交通展品",
+      "tip": "先从街边看车站外观，再进馆看交通展览。离馆时留一站给户外陈列的铁路设备。",
+      "highlight": "站台一侧能看出站房为什么狭长，再和户外陈列的大型设备一并观察。"
+    }
+  },
+  "naples-pier": {
+    "en": {
+      "feature": "A Gulf landmark at the end of the Old Naples street grid",
+      "tip": "Set your route around the signed public beach approach while the deck is rebuilt. Pair the Gulf view with a walk inland to Palm Cottage or Third Street South.",
+      "highlight": "The west end of 12th Avenue South is the sightline to use during reconstruction, from public areas outside the work zone."
+    },
+    "zh": {
+      "feature": "老城街网尽头的墨西哥湾地标",
+      "tip": "栈桥重建期间，散步路线从有指示牌的公共沙滩入口安排。看过海湾后，可往内陆走到棕榈小屋或南第三街。",
+      "highlight": "重建期间，站在南第十二大道西端施工范围外的公共区域，沿街道轴线望向海湾。"
+    }
+  },
+  "north-collier-regional-park": {
+    "en": {
+      "feature": "Wide park grounds with sports fields and recreation paths",
+      "tip": "Choose a destination inside the large park before parking. Leave a little extra walking time between a sports field, a path and a separate recreational building.",
+      "highlight": "The distance between fields and buildings makes a destination-first approach useful, especially if carrying sports gear."
+    },
+    "zh": {
+      "feature": "开阔园区、运动场与休闲步道",
+      "tip": "园区较大，先选要去的设施再停车。运动场、步道和独立休闲建筑之间多留一点步行时间。",
+      "highlight": "运动场和建筑之间有一段路，带装备时先选定目的地再找停车位更方便。"
+    }
+  },
+  "revs-institute": {
+    "en": {
+      "feature": "Road and race cars from the Miles Collier Collections",
+      "tip": "Reserve your time slot before driving over. Choose one era or type of car as a starting point and compare a few designs at a relaxed pace.",
+      "highlight": "Look at two cars from the same era and compare where the cockpit and wheels sit relative to the nose."
+    },
+    "zh": {
+      "feature": "迈尔斯·科利尔馆藏的公路车与赛车",
+      "tip": "开车前先预约入场时段。选一个时期或车型作为起点，再慢慢对照几辆车的设计。",
+      "highlight": "选两辆同时期的车，对照驾驶舱、车轮和车头的位置关系。"
+    }
+  },
+  "river-park-aquatic-center": {
+    "en": {
+      "feature": "A neighborhood pool with lap and family recreation areas",
+      "tip": "Pick the session based on whether the group wants lap swimming or family recreation. Keep the pool program and a separate downtown walk as distinct stops on the day.",
+      "highlight": "The marked swimming lanes and play area serve different groups. Check the session before choosing which side to use."
+    },
+    "zh": {
+      "feature": "兼顾泳道训练与亲子戏水的社区泳池",
+      "tip": "先按想游泳道还是想亲子戏水来选时段。若当天还想逛市中心，可把泳池和市区步行拆成两站。",
+      "highlight": "泳道和戏水区适合不同需求，选去哪一侧之前先看当天的场次安排。"
+    }
+  },
+  "the-baker-museum": {
+    "en": {
+      "feature": "Art exhibitions and a courtyard on the Artis—Naples campus",
+      "tip": "Pick the exhibition you most want to see before arriving. If you also have a concert ticket, leave room between the gallery visit and the performance.",
+      "highlight": "Before leaving, step into the courtyard to see how the museum sits next to the performing arts spaces."
+    },
+    "zh": {
+      "feature": "Artis—Naples 园区的艺术展览与庭院",
+      "tip": "到馆前先挑最想看的展览。如果还买了音乐会票，给逛展和入场之间留一点时间。",
+      "highlight": "离开前走到庭院，看看美术馆与旁边演艺场馆怎样相连。"
+    }
+  },
+  "the-naples-players": {
+    "en": {
+      "feature": "A community playhouse on Fifth Avenue South",
+      "tip": "Use curtain time to work backward for dinner and walking. Once at the theater entrance, go in with enough time to find your seat.",
+      "highlight": "The marquee is a useful point to look for among the shops along Fifth Avenue South."
+    },
+    "zh": {
+      "feature": "南第五大道上的社区剧院",
+      "tip": "从开演时间往前倒推晚餐和步行所需的时间。到剧院后早点进门，给找座位留出余量。",
+      "highlight": "沿南第五大道走过店面时，剧院演出招牌是个容易辨认的地标。"
+    }
+  },
+  "third-street-south": {
+    "en": {
+      "feature": "Low storefronts and planted Old Naples courtyards",
+      "tip": "Allow time to walk into the planted courtyards along the low storefronts. Use 12th Avenue South as your link back to Palm Cottage or the Gulf shore.",
+      "highlight": "The small courtyards break up the low storefronts and make good pauses on a walk between the historic blocks."
+    },
+    "zh": {
+      "feature": "老城低层店面与花木庭院",
+      "tip": "经过低层店面时，留点时间走进种着花木的庭院。走南第十二大道可以接到棕榈小屋或海湾岸边。",
+      "highlight": "小庭院穿插在低层店面之间，走访历史街区时适合入内停留。"
+    }
+  },
+  "tin-city": {
+    "en": {
+      "feature": "Metal-roofed waterfront shops and boat-slip views",
+      "tip": "Walk from the shops toward the water before deciding where to eat. Boat passengers should build their time around the operator's check-in point and departure.",
+      "highlight": "Follow a passage between the tin-roofed buildings to see how the public shops lead toward the working water’s edge."
+    },
+    "zh": {
+      "feature": "铁皮屋顶水岸店铺与泊位景观",
+      "tip": "先从商店走到水边转一圈，再决定在哪吃饭。参加船游的话，以运营方签到点和出发时间为准来安排停留。",
+      "highlight": "从铁皮屋顶建筑之间的通道穿过去，看看店铺如何接到仍有船艇活动的水岸。"
+    }
+  },
+  "wonder-gardens": {
+    "en": {
+      "feature": "Tropical garden paths between animal habitats",
+      "tip": "Pause at one or two viewing areas long enough for children to observe the animals. Use the tropical garden paths to space out those stops.",
+      "highlight": "Stop in the garden’s shaded sections before the next habitat to see how tropical planting frames the viewing paths."
+    },
+    "zh": {
+      "feature": "穿行于动物栖息区之间的热带园路",
+      "tip": "带孩子时，可在一两处观赏区多停一会儿，等他们看清动物。各站之间沿热带植物园路慢慢走。",
+      "highlight": "去下一处动物栖息区前，在有树荫的园路停一下，看看热带植被如何围合观赏通道。"
+    }
+  },
+  "via-miramar-park": {
+    "en": {
+      "feature": "A compact public Gulf access north of Doctor's Pass",
+      "tip": "Keep the Via Miramar access in sight or note it before walking along the shore. Returning the same way takes you back to the shower and foot rinse.",
+      "highlight": "The walk from the street to the sand is part of the experience. Look back as you reach the shore so you can recognize the opening on your return."
+    },
+    "zh": {
+      "feature": "多克特通道以北的小型公共海滩入口",
+      "tip": "沿岸散步前先记住 Via Miramar 入口的位置，回程走原入口就能到冲洗和冲脚处。",
+      "highlight": "从街道走到海边这一段本身就值得留意。到岸边回头看一眼，回程更容易认出入口。"
+    }
+  },
+  "naples-zoo": {
+    "en": {
+      "feature": "Animal habitats set into a historic botanical garden",
+      "tip": "Choose a keeper talk from the day's program and make it the anchor of your loop. Fit nearby animal habitats into the time before and after the talk.",
+      "highlight": "Between habitats, stop to look at the mature plants along the loop, a reminder of the site’s origins as a garden."
+    },
+    "zh": {
+      "feature": "历史植物园里的动物展区",
+      "tip": "从当天节目表挑一场最想听的讲解，把它当环道行程的锚点。讲解前后再顺路看附近的动物展区。",
+      "highlight": "在动物展区之间停一停，看看环道旁的成龄花木，这些植物保留了园地早期的样子。"
+    }
+  },
+  "tigertail-beach-park": {
+    "en": {
+      "feature": "A sheltered lagoon facing an exposed barrier shore",
+      "tip": "Make the lagoon lookout your first stop. Decide from there how much time to give the outer shore, following posted access and carrying your own water.",
+      "highlight": "The lagoon edge and outer shore give two different views of the same barrier landscape. Start at the sheltered side."
+    },
+    "zh": {
+      "feature": "有遮蔽的潟湖与对面的外海沙洲",
+      "tip": "先走到潟湖观景处，再决定留多少时间给外海侧。按通行标牌走，自带饮水。",
+      "highlight": "潟湖与外海岸呈现同一片屏障地貌的两种景色，先从有遮蔽的潟湖岸开始看。"
+    }
+  },
+  "rookery-bay-environmental-learning-center": {
+    "en": {
+      "feature": "Aquariums and exhibits about the estuary",
+      "tip": "Start with the aquarium and interpretive exhibits to understand the estuary. Treat any additional trail in the wider reserve as a separate stop with its own access.",
+      "highlight": "Use the aquarium tanks and the interpretive displays together to see how freshwater and saltwater habitats connect."
+    },
+    "zh": {
+      "feature": "介绍河口生态的水族展示与展览",
+      "tip": "先看水族展示和解说展区，了解河口生态。还想去保护区其他步道的话，把它当作有独立入口的另一站。",
+      "highlight": "把水族箱与解说展板对照着看，了解淡水环境怎样与咸水生境相接。"
+    }
+  },
+  "collier-museum-at-government-center": {
+    "en": {
+      "feature": "County history galleries and landscaped outdoor exhibits",
+      "tip": "Visit the history galleries first so the outdoor objects have context. Save time at the end to follow the landscaped paths between exhibits.",
+      "highlight": "After reading the county-history timeline inside, use the landscaped paths to see the outdoor objects in their setting."
+    },
+    "zh": {
+      "feature": "科利尔县历史展厅与园林式户外展陈",
+      "tip": "先看历史展厅，之后看户外展件就更容易理解背景。离馆前留时间沿有景观绿化的小径走访各展件。",
+      "highlight": "看过室内县史时间线后，再沿绿化小径走访户外展件，留意它们所处的环境。"
+    }
+  }
+}

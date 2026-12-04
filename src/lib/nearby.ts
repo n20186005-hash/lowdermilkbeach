@@ -1,4 +1,5 @@
 import nearby from './nearby-data.json';
+import editorial from './nearby-editorial.json';
 
 export const places = nearby;
 export const nearbyGroups = [
@@ -15,8 +16,33 @@ export function nearbyLocale(locale: string): NearbyLocale {
 }
 
 export function nearbyMap(place: NearbyPlace) {
-  const query = encodeURIComponent(place.en.name + ', ' + place.address);
-  return 'https://www.google.com/maps/search/?api=1&query=' + query;
+  const params = new URLSearchParams({ api: '1', query: `${place.en.name}, ${place.address}` });
+  return `https://www.google.com/maps/search/?${params.toString()}`;
+}
+
+export const nearbyEditorial: Record<string, (typeof editorial)[keyof typeof editorial]> = editorial;
+
+const operatorNamesZh: Record<string, string> = {
+  'City of Naples': '那不勒斯市政府',
+  'City of Naples (public street)': '那不勒斯市政府（公共街道）',
+  'Collier County Parks & Recreation': '科利尔县公园与娱乐部门',
+  'Florida State Parks': '佛罗里达州立公园系统',
+  'Naples Botanical Garden': '那不勒斯植物园',
+  'Naples Historical Society': '那不勒斯历史协会',
+  'National Audubon Society': '美国国家奥杜邦协会',
+  'Holocaust Museum & Cohen Education Center': '大屠杀博物馆与科恩教育中心',
+  'Collier County Museums': '科利尔县博物馆体系',
+  'Revs Institute': '雷夫斯汽车博物馆',
+  'The Naples Players': '那不勒斯剧团',
+  'Tin City Waterfront Shops': '锡城水岸街区运营方',
+  'Wonder Gardens': '奇趣花园',
+  'Naples Zoo at Caribbean Gardens': '加勒比花园那不勒斯动物园',
+  'Rookery Bay National Estuarine Research Reserve': '鲁克里湾国家河口研究保护区',
+  'Golisano Children’s Museum of Naples': '戈利萨诺那不勒斯儿童博物馆',
+};
+
+export function nearbyOperator(place: NearbyPlace, locale: NearbyLocale) {
+  return locale === 'zh' ? operatorNamesZh[place.operator] ?? place.operator : place.operator;
 }
 
 export const nearbyRatings: Record<string, { value: string; count: string }> = {

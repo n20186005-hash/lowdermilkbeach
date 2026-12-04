@@ -1,9 +1,12 @@
 import { getMessages } from 'next-intl/server';
+import { nearbyLocale, places } from '@/lib/nearby';
 import { TOPICS, TOPIC_CATEGORIES, type TopicCategory } from '@/lib/topics';
 
 export default async function GuideIndex({ locale }: { locale: string }) {
   const messages = (await getMessages()) as any;
-  const prefix = locale === 'zh' ? '/zh' : '/en';
+  const lang = nearbyLocale(locale);
+  const prefix = `/${lang}`;
+  const featured = places.filter(place => ['baker-park', 'clam-pass-park', 'naples-botanical-garden'].includes(place.slug));
 
   const groups = TOPIC_CATEGORIES.map((cat) => ({
     id: cat.id as TopicCategory,
@@ -30,13 +33,27 @@ export default async function GuideIndex({ locale }: { locale: string }) {
         </p>
         <div className="w-12 h-0.5 mb-10" style={{ background: 'var(--accent)' }} />
 
-        <a
-          href={`${prefix}/nearby`}
-          className="inline-block rounded-xl border p-4 mb-8 font-medium"
-          style={{ borderColor: 'var(--border-color)', background: 'var(--bg-tertiary)', color: 'var(--accent)' }}
-        >
-          {locale === 'zh' ? '周边游览' : 'Explore nearby places'}
-        </a>
+        <section aria-labelledby="nearby-heading" className="mb-10">
+          <h3 id="nearby-heading" className="font-display text-xl font-semibold mb-4">
+            {lang === 'zh' ? '周边游览' : 'Explore nearby places'}
+          </h3>
+          <div className="grid gap-3 sm:grid-cols-3">
+            {featured.map(place => (
+              <a
+                key={place.slug}
+                href={`${prefix}/nearby/${place.slug}`}
+                className="rounded-xl border p-4 transition-transform hover:-translate-y-0.5"
+                style={{ borderColor: 'var(--border-color)', background: 'var(--bg-tertiary)' }}
+              >
+                <span className="font-semibold">{place[lang].name}</span>
+                <p className="mt-1 text-sm" style={{ color: 'var(--text-secondary)' }}>{place[lang].intro}</p>
+              </a>
+            ))}
+          </div>
+          <a href={`${prefix}/nearby`} className="inline-block mt-4 underline underline-offset-4" style={{ color: 'var(--accent)' }}>
+            {lang === 'zh' ? '查看全部周边景点' : 'View all nearby places'}
+          </a>
+        </section>
         <div className="space-y-10">
           {groups.map((group) => (
             <div key={group.id}>

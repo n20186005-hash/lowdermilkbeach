@@ -311,7 +311,7 @@
     "slug": "corkscrew-swamp-sanctuary",
     "address": "375 Sanctuary Road W, Naples, FL 34120",
     "operator": "National Audubon Society",
-    "website": "https://corkscrew.audubon.org/visit",
+    "website": "https://www.audubon.org/corkscrew/visit",
     "image": {
       "path": "/nearby/corkscrew-swamp-sanctuary.webp",
       "width": 1200,
@@ -320,16 +320,16 @@
     "group": "parks",
     "en": {
       "name": "Audubon Corkscrew Swamp Sanctuary",
-      "hours": "Check the timed-entry calendar before the inland drive.",
-      "fee": "Paid admission. Reserve your entry time online.",
+      "hours": "May 1–Dec 15: entry 8 a.m.–1 p.m., boardwalk closes at 3 p.m. Dec 16–Apr 30: entry 8 a.m.–3 p.m., boardwalk closes at 5 p.m.",
+      "fee": "General admission $17, ages 6–14 $6, under 6 free. Book a time online.",
       "intro": "A raised trail threads through pine flatwoods, wet prairie and old-growth bald cypress. This is an inland outing with a different landscape from Lowdermilk.",
       "route": "Navigate to the visitor center on Sanctuary Road. Bring water and walk the boardwalk at a slow pace, stopping at openings in the canopy to watch for birds.",
       "photo": "Use the shape of the towering cypress trunks for a vertical composition. Stay on the boardwalk."
     },
     "zh": {
       "name": "奥杜邦螺旋沼泽保护区",
-      "hours": "往内陆开车前，先查看分时入场日历。",
-      "fee": "入场收费，可在线预约入场时段。",
+      "hours": "5 月 1 日至 12 月 15 日 8:00–13:00 入场，15:00 关闭栈道。12 月 16 日至 4 月 30 日 8:00–15:00 入场，17:00 关闭栈道。",
+      "fee": "普通票 17 美元，6–14 岁 6 美元，6 岁以下免费。可在线预约时段。",
       "intro": "架高步道串起松林、湿草原和老生落羽杉林。这里适合安排成一趟内陆之旅，和劳德米尔克海滩是两种景色。",
       "route": "导航到 Sanctuary Road 的游客中心，带上水，放慢脚步走栈道，在林间视野开阔处停下观鸟。",
       "photo": "站在栈道上竖拍，把高大的落羽杉树干从下到上收进取景框。"
@@ -393,9 +393,9 @@
   },
   {
     "slug": "holocaust-museum-cohen-education-center",
-    "address": "975 Imperial Golf Course Blvd, Naples, FL 34110",
+    "address": "975 Imperial Golf Course Blvd., Suite 108, Naples, FL 34110",
     "operator": "Holocaust Museum & Cohen Education Center",
-    "website": "https://hmcec.org/",
+    "website": "https://hmcec.org/visit/museum-hours-and-location/",
     "image": {
       "path": "/nearby/holocaust-museum-cohen-education-center.webp",
       "width": 1200,
@@ -404,7 +404,7 @@
     "group": "culture",
     "en": {
       "name": "Holocaust Museum & Cohen Education Center",
-      "hours": "Check the museum's daily schedule and last admission.",
+      "hours": "Tuesday–Sunday 1–4:30 p.m., last admission 3:30 p.m. Closed Mondays and listed holidays.",
       "fee": "Paid admission. See the museum for ticket options.",
       "intro": "Artifacts, photographs and individual stories document the Holocaust and its aftermath in a North Naples museum.",
       "route": "Use the Imperial Golf Course Boulevard address. Leave time to read the narratives at your own pace. If visiting with children, review the exhibit themes together before entering.",
@@ -412,7 +412,7 @@
     },
     "zh": {
       "name": "大屠杀博物馆与科恩教育中心",
-      "hours": "当天开放和最晚入馆时间见馆方日程。",
+      "hours": "周二至周日 13:00–16:30，15:30 停止入场。周一及馆方列出的节日闭馆。",
       "fee": "入馆收费，票种见馆方公告。",
       "intro": "这座北那不勒斯博物馆用实物、照片和个人故事讲述大屠杀及其后续影响。",
       "route": "导航到 Imperial Golf Course Boulevard。留时间慢慢读展板，带孩子同行时，可先一起了解展览主题。",
@@ -591,7 +591,7 @@
     "slug": "the-baker-museum",
     "address": "5833 Pelican Bay Blvd, Naples, FL 34108",
     "operator": "Artis—Naples",
-    "website": "https://artisnaples.org/baker-museum/",
+    "website": "https://artisnaples.org/baker-museum/admission",
     "image": {
       "path": "/nearby/the-baker-museum.webp",
       "width": 1200,
@@ -600,16 +600,16 @@
     "group": "culture",
     "en": {
       "name": "The Baker Museum",
-      "hours": "See the Artis—Naples calendar for museum hours.",
-      "fee": "Paid museum admission. Exhibitions and special events may have separate terms.",
+      "hours": "Tuesday–Saturday 10 a.m.–4 p.m., Sunday noon–4 p.m. Closed Mondays, Thanksgiving, Christmas Day and New Year’s Day.",
+      "fee": "Adults $10, full-time students and active military $5 with ID, ages 17 and under free. Check separately ticketed performances and events.",
       "intro": "Modern and contemporary works fill the galleries of the Artis—Naples campus museum, with changing exhibitions alongside the collection.",
       "route": "Use the Pelican Bay Boulevard entrance and follow museum signs on the campus. Read the exhibition list before choosing which galleries to spend most of your visit in.",
       "photo": "Look up from the public courtyard for an exterior architectural photo. In galleries, follow each exhibition's rules."
     },
     "zh": {
       "name": "贝克艺术博物馆",
-      "hours": "开放时段见 Artis—Naples 日历。",
-      "fee": "入馆收费，特展和活动可有独立票务安排。",
+      "hours": "周二至周六 10:00–16:00，周日 12:00–16:00。周一、感恩节、圣诞节及元旦闭馆。",
+      "fee": "成人 10 美元，全日制学生及现役军人凭证 5 美元，17 岁及以下免费。演出及单独售票活动另查票价。",
       "intro": "Artis—Naples 园区内的博物馆以现代与当代艺术为主，常设馆藏之外还有轮换展览。",
       "route": "从 Pelican Bay Boulevard 进入园区，按标牌走向美术馆。先看展览清单，再挑最想细看的展厅。",
       "photo": "可在公共庭院仰拍建筑外观，展厅内依各展览规定。"
@@ -703,7 +703,7 @@
     "slug": "wonder-gardens",
     "address": "27180 Old 41 Rd, Bonita Springs, FL 34135",
     "operator": "Wonder Gardens",
-    "website": "https://wondergardens.org/",
+    "website": "https://wondergardens.org/admission/",
     "image": {
       "path": "/nearby/wonder-gardens.webp",
       "width": 1200,
@@ -712,16 +712,16 @@
     "group": "culture",
     "en": {
       "name": "Wonder Gardens",
-      "hours": "See the garden's visitor calendar for seasonal hours.",
-      "fee": "Paid admission. Check the garden's ticket page.",
+      "hours": "9 a.m.–4 p.m., last admission at 3 p.m.",
+      "fee": "Ages 13–64 $19, ages 3–12 $14, ages 65+ $17, under 3 free.",
       "intro": "A historic Bonita Springs garden with tropical plantings and resident wildlife makes an extra stop north of Naples.",
       "route": "Drive to Old 41 Road in downtown Bonita Springs. Follow the garden paths between planted sections and wildlife habitats. Give children time to watch from the marked viewing areas.",
       "photo": "Use the garden path to frame dense tropical foliage and keep the camera outside habitat barriers."
     },
     "zh": {
       "name": "奇趣花园",
-      "hours": "季节开放时间见园方日历。",
-      "fee": "入园收费，票价见园方购票页。",
+      "hours": "9:00–16:00，15:00 停止入场。",
+      "fee": "13–64 岁 19 美元，3–12 岁 14 美元，65 岁及以上 17 美元，3 岁以下免费。",
       "intro": "博尼塔斯普林斯的历史花园有热带植物与园内动物，适合往那不勒斯以北走时加一站。",
       "route": "开车到博尼塔斯普林斯市中心的 Old 41 Road，沿园路穿过植物展示区和动物栖息区，带孩子的话，可在标示的观察区多停一会儿。",
       "photo": "从园路取景拍茂密的热带植物，相机留在动物栖息区围栏之外。"
@@ -759,7 +759,7 @@
     "slug": "naples-zoo",
     "address": "1590 Goodlette-Frank Rd, Naples, FL 34102",
     "operator": "Naples Zoo at Caribbean Gardens",
-    "website": "https://www.napleszoo.org/",
+    "website": "https://www.napleszoo.org/default.aspx?p=137469",
     "image": {
       "path": "/nearby/naples-zoo.webp",
       "width": 1440,
@@ -768,7 +768,7 @@
     "group": "culture",
     "en": {
       "name": "Naples Zoo at Caribbean Gardens",
-      "hours": "9 a.m.–4:30 p.m. Check special-event hours.",
+      "hours": "9 a.m.–4:30 p.m., last entry at 3:30 p.m. Check special-event hours.",
       "fee": "Paid admission. Current age bands and discounts are listed by the zoo.",
       "intro": "Animal habitats sit amid established botanical plantings in a compact Naples zoo.",
       "route": "Use the zoo entrance at 1590 Goodlette-Frank Road. Pick up the zoo map before heading into the loop and check the day's program for animal talks.",
@@ -776,7 +776,7 @@
     },
     "zh": {
       "name": "加勒比花园那不勒斯动物园",
-      "hours": "9:00–16:30，特殊活动时段见园方。",
+      "hours": "9:00–16:30，15:30 停止入场。特别活动开放时段见园方。",
       "fee": "入园收费，各年龄票价与优惠见园方。",
       "intro": "这座那不勒斯动物园坐落在历史植物园中，沿途在成熟的花木间串起各动物展区。",
       "route": "从 Goodlette-Frank Road 1590 号动物园入口进场。先拿园区图，再顺着游览环道走，并查看当天的动物讲解。",
