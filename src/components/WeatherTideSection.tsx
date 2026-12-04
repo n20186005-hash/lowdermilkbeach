@@ -354,7 +354,20 @@ export default async function WeatherTideSection() {
   const imperial = locale === 'en';
   const hour12 = imperial;
 
-  const [forecast, marine] = await Promise.all([getForecast(), getMarine()]);
+  const feeds = await Promise.all([getForecast(), getMarine()]).catch(() => null);
+  if (!feeds) {
+    return (
+      <section id="beach-weather" className="section-padding" style={{ background: 'var(--bg-secondary)' }}>
+        <div className="max-w-6xl mx-auto">
+          <h2 className="font-display text-3xl sm:text-4xl font-semibold mb-2">{t('title')}</h2>
+          <a href={`/${locale}/beach-conditions`} className="underline underline-offset-4" style={{ color: 'var(--accent)' }}>
+            {locale === 'zh' ? '查看海滩状况与预报链接' : 'Beach conditions and forecast links'}
+          </a>
+        </div>
+      </section>
+    );
+  }
+  const [forecast, marine] = feeds;
 
   const current = forecast.current;
   const daily = forecast.daily;
