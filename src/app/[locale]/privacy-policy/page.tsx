@@ -55,6 +55,7 @@ function PrivacyContent() {
         <div className="w-12 h-0.5 mb-10" style={{ background: 'var(--accent)' }} />
 
         <div className="space-y-8">
+          <p>{({"en": "This site does not automatically request weather or tide data. If you follow an external link, the destination’s privacy policy applies.", "zh": "本站不会自动请求天气或潮汐数据。打开外部链接后，适用目标网站的隐私政策。"})[locale as "en" | "zh"] ?? "This site does not automatically request weather or tide data. If you follow an external link, the destination’s privacy policy applies."}</p>
           {sections.map((section, i) => (
             <div key={i}>
               <h2 className="font-display text-xl font-semibold mb-3" style={{ color: 'var(--text-primary)' }}>
