@@ -16,6 +16,24 @@ export function generateStaticParams() {
 
 const notes: Record<string, (typeof visitNotes)[keyof typeof visitNotes]> = visitNotes;
 
+const tinCityCruise = {
+  url: 'https://us.trip.com/things-to-do/detail/106930248/?Allianceid=7974128&SID=339448523&trip_sub1=tin-city-naples-sightseeing&trip_sub3=D22923049',
+  en: {
+    title: 'Naples sightseeing cruise from Tin City',
+    description: 'Pure Florida’s 90-minute sightseeing cruise leaves from Tin City aboard the Double Sunshine. Check departure times and cancellation terms on Trip.com before booking. Wildlife sightings vary.',
+    disclosure: 'We may earn a commission if you book through this Trip.com link.',
+    button: 'Check cruise times on Trip.com',
+    freeOption: 'Free self-guided option: Browse Tin City’s waterfront shops and watch boats from public walkways. No cruise ticket is needed.',
+  },
+  zh: {
+    title: '从 Tin City 出发的那不勒斯观光船',
+    description: 'Pure Florida 的 Double Sunshine 观光船从 Tin City 出发，航程约 90 分钟。预订前请在 Trip.com 核对出发时间和取消条款。能否看到野生动物视当天情况而定。',
+    disclosure: '如果你通过此 Trip.com 链接预订，我们可能会获得佣金。',
+    button: '在 Trip.com 查看船班',
+    freeOption: '免费自助选项：逛逛 Tin City 的滨水商店，在公共步道上看船，无需购买船票。',
+  },
+};
+
 function GuideSection({ title, children }: { title: string; children: ReactNode }) {
   return (
     <section>
@@ -110,6 +128,7 @@ export default async function NearbyPlacePage({ params }: Props) {
   const page = place[lang];
   const t = labels[lang];
   const editorial = nearbyEditorial[place.slug][lang];
+  const cruise = place.slug === 'tin-city' ? tinCityCruise[lang] : null;
   const manager = nearbyOperator(place, lang);
   const directory = `/${lang}/nearby`;
   const url = `${BASE_URL}${directory}/${place.slug}`;
@@ -181,6 +200,22 @@ export default async function NearbyPlacePage({ params }: Props) {
           <GuideSection title={t.tips}>
             <p className="leading-relaxed">{tip}</p>
           </GuideSection>
+          {cruise && (
+            <section aria-labelledby="tin-city-cruise" className="space-y-4 rounded-xl border p-5 sm:p-6" style={{ borderColor: 'var(--border-color)', background: 'var(--bg-tertiary)' }}>
+              <h2 id="tin-city-cruise" className="font-display text-2xl font-semibold">{cruise.title}</h2>
+              <p className="leading-relaxed">{cruise.description}</p>
+              <p id="tin-city-cruise-disclosure" className="text-sm leading-relaxed">{cruise.disclosure}</p>
+              <a
+                href={tinCityCruise.url}
+                rel="sponsored"
+                aria-describedby="tin-city-cruise-disclosure"
+                className="inline-flex min-h-16 w-full items-center justify-center rounded-lg bg-water-800 px-5 py-3 text-center font-semibold text-white hover:bg-water-900 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-current sm:w-auto"
+              >
+                {cruise.button}
+              </a>
+              <p className="leading-relaxed">{cruise.freeOption}</p>
+            </section>
+          )}
           <GuideSection title={t.feature}>
             <p className="leading-relaxed">{highlight}</p>
           </GuideSection>
